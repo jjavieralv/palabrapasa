@@ -57228,5 +57228,199 @@
         "letter": "z"
       }
     ]
+  },
+  {
+    "date": "2026-11-29",
+    "words": [
+      {
+        "id": "05140",
+        "lemma": "apabullante",
+        "definition": "apabullante se refiere a algo que es tan grande o impresionante que abruma a alguien.",
+        "type": "empieza",
+        "letter": "a"
+      },
+      {
+        "id": "30285",
+        "lemma": "fabada",
+        "definition": "Plato tradicional de la gastronomía asturiana a base de judías blancas, chorizo, tocino y morcilla.",
+        "type": "contiene",
+        "letter": "b"
+      },
+      {
+        "id": "11471",
+        "lemma": "calbote",
+        "definition": "Una bola de madera usada para jugar juegos como el boliche.",
+        "type": "empieza",
+        "letter": "c"
+      },
+      {
+        "id": "45659",
+        "lemma": "nombradamente",
+        "definition": "con nombre específico.",
+        "type": "contiene",
+        "letter": "d"
+      },
+      {
+        "id": "51148",
+        "lemma": "postemilla",
+        "definition": "Estado de ánimo en el que uno se siente abatido por algo.",
+        "type": "contiene",
+        "letter": "e"
+      },
+      {
+        "id": "15046",
+        "lemma": "chiflis",
+        "definition": "Una bebida alcohólica hecha con miel, agua y hierbas",
+        "type": "contiene",
+        "letter": "f"
+      },
+      {
+        "id": "44406",
+        "lemma": "moringa",
+        "definition": "Árbol de la familia de las moringáceas, originario de la India y conocido por sus propiedades curativas.",
+        "type": "contiene",
+        "letter": "g"
+      },
+      {
+        "id": "34932",
+        "lemma": "hemograma",
+        "definition": "Análisis de sangre que mide los diferentes elementos en la sangre, como glóbulos rojos, glóbulos blancos y plaquetas.",
+        "type": "empieza",
+        "letter": "h"
+      },
+      {
+        "id": "40209",
+        "lemma": "ligagamba",
+        "definition": "Una técnica de encordado usada en la construcción de barcos.",
+        "type": "contiene",
+        "letter": "i"
+      },
+      {
+        "id": "03988",
+        "lemma": "amejoramiento",
+        "definition": "El amejoramiento es el proceso de mejorar o perfeccionar algo.",
+        "type": "contiene",
+        "letter": "j"
+      },
+      {
+        "id": "61550",
+        "lemma": "tetrabrik",
+        "definition": "envase de cartón con cuatro paredes.",
+        "type": "contiene",
+        "letter": "k"
+      },
+      {
+        "id": "18493",
+        "lemma": "convival",
+        "definition": "relacionado con la convivencia",
+        "type": "contiene",
+        "letter": "l"
+      },
+      {
+        "id": "41501",
+        "lemma": "malingrar",
+        "definition": "Hablar mal de alguien.",
+        "type": "empieza",
+        "letter": "m"
+      },
+      {
+        "id": "45381",
+        "lemma": "nepe",
+        "definition": "Persona muy torpe o lenta.",
+        "type": "empieza",
+        "letter": "n"
+      },
+      {
+        "id": "61590",
+        "lemma": "teñidura",
+        "definition": "Proceso de dar color a un material, como la tela, mediante el uso de tintes.",
+        "type": "contiene",
+        "letter": "ñ"
+      },
+      {
+        "id": "46746",
+        "lemma": "orto",
+        "definition": "Un pequeño huerto, generalmente en un patio trasero.",
+        "type": "empieza",
+        "letter": "o"
+      },
+      {
+        "id": "51477",
+        "lemma": "prematuridad",
+        "definition": "La prematuridad es el nacimiento de un bebé antes de la semana 37 de embarazo.",
+        "type": "empieza",
+        "letter": "p"
+      },
+      {
+        "id": "64261",
+        "lemma": "valquiria",
+        "definition": "Rimbombe: Sonido sordo y profundo.",
+        "type": "contiene",
+        "letter": "q"
+      },
+      {
+        "id": "53280",
+        "lemma": "radioyente",
+        "definition": "Un radioyente es una persona que escucha la radio.",
+        "type": "empieza",
+        "letter": "r"
+      },
+      {
+        "id": "59776",
+        "lemma": "sugerir",
+        "definition": "dar una idea para que sea considerada.",
+        "type": "empieza",
+        "letter": "s"
+      },
+      {
+        "id": "63411",
+        "lemma": "trompón",
+        "definition": "una persona que no cumple con sus obligaciones.",
+        "type": "empieza",
+        "letter": "t"
+      },
+      {
+        "id": "47975",
+        "lemma": "particularidad",
+        "definition": "La particularidad es una característica única y distintiva de una persona o cosa.",
+        "type": "contiene",
+        "letter": "u"
+      },
+      {
+        "id": "45213",
+        "lemma": "navegación",
+        "definition": "El acto de navegar.",
+        "type": "contiene",
+        "letter": "v"
+      },
+      {
+        "id": "58237",
+        "lemma": "showman",
+        "definition": "Persona que se dedica a la organización de espectáculos públicos.",
+        "type": "contiene",
+        "letter": "w"
+      },
+      {
+        "id": "65579",
+        "lemma": "xenón",
+        "definition": "Un elemento químico gasoso con el símbolo Xe y el número atómico 54.",
+        "type": "empieza",
+        "letter": "x"
+      },
+      {
+        "id": "65700",
+        "lemma": "yero",
+        "definition": "Un tipo de teja de metal hecha de aluminio o cobre.",
+        "type": "empieza",
+        "letter": "y"
+      },
+      {
+        "id": "66332",
+        "lemma": "zurriburri",
+        "definition": "Expresión utilizada para expresar asombro o admiración.",
+        "type": "empieza",
+        "letter": "z"
+      }
+    ]
   }
 ]
