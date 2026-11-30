@@ -57422,5 +57422,199 @@
         "letter": "z"
       }
     ]
+  },
+  {
+    "date": "2026-11-30",
+    "words": [
+      {
+        "id": "13559",
+        "lemma": "cauce",
+        "definition": "Un cauce es el curso de un arroyo, río o arroyuelo.",
+        "type": "contiene",
+        "letter": "a"
+      },
+      {
+        "id": "63977",
+        "lemma": "urbanización",
+        "definition": "el proceso de convertir un área rural en un área urbana",
+        "type": "contiene",
+        "letter": "b"
+      },
+      {
+        "id": "13372",
+        "lemma": "castrista",
+        "definition": "persona que apoya el gobierno de Fidel Castro en Cuba.",
+        "type": "empieza",
+        "letter": "c"
+      },
+      {
+        "id": "20927",
+        "lemma": "denostable",
+        "definition": "Despreciable.",
+        "type": "empieza",
+        "letter": "d"
+      },
+      {
+        "id": "29477",
+        "lemma": "estrangul",
+        "definition": "Estrangul es un verbo que significa \"estrangular\".",
+        "type": "empieza",
+        "letter": "e"
+      },
+      {
+        "id": "02385",
+        "lemma": "alacalufe",
+        "definition": "Una tribu de los canoeros indígenas de Chile.",
+        "type": "contiene",
+        "letter": "f"
+      },
+      {
+        "id": "33141",
+        "lemma": "generalista",
+        "definition": "Que se ocupa de una variedad de temas.",
+        "type": "empieza",
+        "letter": "g"
+      },
+      {
+        "id": "34634",
+        "lemma": "hachote",
+        "definition": "una herramienta usada para hacer hoyos en la tierra.",
+        "type": "empieza",
+        "letter": "h"
+      },
+      {
+        "id": "54099",
+        "lemma": "reconcentramiento",
+        "definition": "Acción de concentrar a una población en un mismo lugar.",
+        "type": "contiene",
+        "letter": "i"
+      },
+      {
+        "id": "58340",
+        "lemma": "sijismo",
+        "definition": "Una filosofía religiosa originaria de la India.",
+        "type": "contiene",
+        "letter": "j"
+      },
+      {
+        "id": "39117",
+        "lemma": "kan",
+        "definition": "El kan es una unidad de medida japonesa equivalente aproximadamente a 3,3 litros.",
+        "type": "empieza",
+        "letter": "k"
+      },
+      {
+        "id": "53251",
+        "lemma": "radiología",
+        "definition": "especialidad médica que utiliza la radiación para diagnosticar y tratar enfermedades",
+        "type": "contiene",
+        "letter": "l"
+      },
+      {
+        "id": "42659",
+        "lemma": "mecatazo",
+        "definition": "Golpe fuerte con una herramienta.",
+        "type": "empieza",
+        "letter": "m"
+      },
+      {
+        "id": "45168",
+        "lemma": "natividad",
+        "definition": "Natividad es la celebración de la nacida de Jesucristo.",
+        "type": "empieza",
+        "letter": "n"
+      },
+      {
+        "id": "45929",
+        "lemma": "ñiquiñaque",
+        "definition": "Un ñiquiñaque es una persona que se comporta de manera traviesa o desobediente.",
+        "type": "empieza",
+        "letter": "ñ"
+      },
+      {
+        "id": "16857",
+        "lemma": "colindante",
+        "definition": "adjetivo que se refiere a algo o alguien que está en contacto directo con otro.",
+        "type": "contiene",
+        "letter": "o"
+      },
+      {
+        "id": "30625",
+        "lemma": "farmacodependiente",
+        "definition": "un farmacodependiente es alguien que está físicamente o psicológicamente adicto a una droga.",
+        "type": "contiene",
+        "letter": "p"
+      },
+      {
+        "id": "23229",
+        "lemma": "desquite",
+        "definition": "Represalia, venganza.",
+        "type": "contiene",
+        "letter": "q"
+      },
+      {
+        "id": "55026",
+        "lemma": "rentabilizar",
+        "definition": "obtener un beneficio de algo.",
+        "type": "empieza",
+        "letter": "r"
+      },
+      {
+        "id": "57087",
+        "lemma": "saltación",
+        "definition": "salto.",
+        "type": "empieza",
+        "letter": "s"
+      },
+      {
+        "id": "62890",
+        "lemma": "traspasar",
+        "definition": "pasar algo de un lugar a otro.",
+        "type": "empieza",
+        "letter": "t"
+      },
+      {
+        "id": "56853",
+        "lemma": "sacudidura",
+        "definition": "El acto de sacudir algo con fuerza.",
+        "type": "contiene",
+        "letter": "u"
+      },
+      {
+        "id": "64368",
+        "lemma": "varilla",
+        "definition": "Pieza cilíndrica de metal, madera u otro material.",
+        "type": "empieza",
+        "letter": "v"
+      },
+      {
+        "id": "65556",
+        "lemma": "waterpolo",
+        "definition": "Deporte acuático en el que dos equipos compiten por meter un balón en una portería.",
+        "type": "empieza",
+        "letter": "w"
+      },
+      {
+        "id": "21881",
+        "lemma": "descontextualizar",
+        "definition": "Separar algo de su contexto original.",
+        "type": "contiene",
+        "letter": "x"
+      },
+      {
+        "id": "65868",
+        "lemma": "zagaya",
+        "definition": "Arma de fuego de largo alcance usada en la antigüedad.",
+        "type": "contiene",
+        "letter": "y"
+      },
+      {
+        "id": "11751",
+        "lemma": "calvez",
+        "definition": "Una cesta de mimbre con un asa, usada para transportar cosas.",
+        "type": "contiene",
+        "letter": "z"
+      }
+    ]
   }
 ]
