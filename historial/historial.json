@@ -57616,5 +57616,199 @@
         "letter": "z"
       }
     ]
+  },
+  {
+    "date": "2026-12-02",
+    "words": [
+      {
+        "id": "61839",
+        "lemma": "tirar",
+        "definition": "lanzar o arrojar algo.",
+        "type": "contiene",
+        "letter": "a"
+      },
+      {
+        "id": "57907",
+        "lemma": "sensibilizar",
+        "definition": "Hacer que alguien sea consciente de un tema.",
+        "type": "contiene",
+        "letter": "b"
+      },
+      {
+        "id": "37831",
+        "lemma": "interdicción",
+        "definition": "prohibición.",
+        "type": "contiene",
+        "letter": "c"
+      },
+      {
+        "id": "01574",
+        "lemma": "afeitada",
+        "definition": "Una técnica de afeitado para eliminar el vello facial.",
+        "type": "contiene",
+        "letter": "d"
+      },
+      {
+        "id": "28851",
+        "lemma": "espicanardi",
+        "definition": "El espicanardi es una danza tradicional de la región de Cantabria, España.",
+        "type": "empieza",
+        "letter": "e"
+      },
+      {
+        "id": "28538",
+        "lemma": "esfoyaza",
+        "definition": "Una masa de harina y agua, cocinada al vapor o al horno para formar una masa esponjosa.",
+        "type": "contiene",
+        "letter": "f"
+      },
+      {
+        "id": "64958",
+        "lemma": "vicealmirantazgo",
+        "definition": "Rango de un vicealmirante.",
+        "type": "contiene",
+        "letter": "g"
+      },
+      {
+        "id": "34801",
+        "lemma": "heavy",
+        "definition": "Pesado.",
+        "type": "empieza",
+        "letter": "h"
+      },
+      {
+        "id": "36701",
+        "lemma": "inclinación",
+        "definition": "La inclinación es la tendencia de una persona a sentir o actuar de una determinada manera.",
+        "type": "empieza",
+        "letter": "i"
+      },
+      {
+        "id": "54719",
+        "lemma": "rejado",
+        "definition": "Un rejado es una estructura de madera o metal con barras horizontales y verticales que se utiliza para sostener o separar una cosa de otra.",
+        "type": "contiene",
+        "letter": "j"
+      },
+      {
+        "id": "47874",
+        "lemma": "párkinson",
+        "definition": "Una enfermedad neurodegenerativa que causa temblores, rigidez muscular y problemas de equilibrio.",
+        "type": "contiene",
+        "letter": "k"
+      },
+      {
+        "id": "58681",
+        "lemma": "sobalevismo",
+        "definition": "El sobalevismo es una filosofía política que se basa en el principio de que el Estado debe ser una fuerza de cambio para mejorar la vida de los ciudadanos.",
+        "type": "contiene",
+        "letter": "l"
+      },
+      {
+        "id": "43537",
+        "lemma": "millardo",
+        "definition": "Cantidad igual a un millón de millones.",
+        "type": "empieza",
+        "letter": "m"
+      },
+      {
+        "id": "24540",
+        "lemma": "dragonear",
+        "definition": "Hacer ruidos como los de un dragón.",
+        "type": "contiene",
+        "letter": "n"
+      },
+      {
+        "id": "19163",
+        "lemma": "costriñir",
+        "definition": "limitar algo.",
+        "type": "contiene",
+        "letter": "ñ"
+      },
+      {
+        "id": "46332",
+        "lemma": "olingo",
+        "definition": "Un pequeño mamífero de América Central y del Sur.",
+        "type": "empieza",
+        "letter": "o"
+      },
+      {
+        "id": "07746",
+        "lemma": "aviespa",
+        "definition": "Un insecto pequeño y agresivo que tiene un abdomen amarillo y negro.",
+        "type": "contiene",
+        "letter": "p"
+      },
+      {
+        "id": "52857",
+        "lemma": "quiaca",
+        "definition": "Es una palabra de origen quechua que se refiere a una persona que es muy habladora.",
+        "type": "empieza",
+        "letter": "q"
+      },
+      {
+        "id": "10532",
+        "lemma": "broquel",
+        "definition": "Escudo circular usado en la Edad Media.",
+        "type": "contiene",
+        "letter": "r"
+      },
+      {
+        "id": "03593",
+        "lemma": "alpinismo",
+        "definition": "Deporte que involucra la escalada de montañas.",
+        "type": "contiene",
+        "letter": "s"
+      },
+      {
+        "id": "63588",
+        "lemma": "tullidez",
+        "definition": "El estado de ser tullido.",
+        "type": "empieza",
+        "letter": "t"
+      },
+      {
+        "id": "59637",
+        "lemma": "subsiguiente",
+        "definition": "Que sigue inmediatamente a otra cosa.",
+        "type": "contiene",
+        "letter": "u"
+      },
+      {
+        "id": "65426",
+        "lemma": "voleibol",
+        "definition": "Un deporte de equipo en el que se usan una red para dividir dos equipos que tratan de pasar la pelota por encima de la red para que el otro equipo no la pueda devolver.",
+        "type": "empieza",
+        "letter": "v"
+      },
+      {
+        "id": "65550",
+        "lemma": "wahabí",
+        "definition": "Persona que sigue la doctrina islámica wahabí.",
+        "type": "empieza",
+        "letter": "w"
+      },
+      {
+        "id": "65580",
+        "lemma": "xerocopia",
+        "definition": "Copia hecha con una máquina de fotocopiar.",
+        "type": "empieza",
+        "letter": "x"
+      },
+      {
+        "id": "65693",
+        "lemma": "yerbazal",
+        "definition": "Pequeño jardín de hierbas aromáticas, generalmente usado para fines culinarios.",
+        "type": "empieza",
+        "letter": "y"
+      },
+      {
+        "id": "66066",
+        "lemma": "zaranda",
+        "definition": "Una criba para separar partículas de un material.",
+        "type": "empieza",
+        "letter": "z"
+      }
+    ]
   }
 ]
