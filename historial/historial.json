@@ -57810,5 +57810,199 @@
         "letter": "z"
       }
     ]
+  },
+  {
+    "date": "2026-12-03",
+    "words": [
+      {
+        "id": "03170",
+        "lemma": "alienismo",
+        "definition": "El estudio de los trastornos mentales.",
+        "type": "empieza",
+        "letter": "a"
+      },
+      {
+        "id": "13129",
+        "lemma": "cartabón",
+        "definition": "Instrumento para medir ángulos.",
+        "type": "contiene",
+        "letter": "b"
+      },
+      {
+        "id": "28107",
+        "lemma": "escardar",
+        "definition": "Deshierbar.",
+        "type": "contiene",
+        "letter": "c"
+      },
+      {
+        "id": "21989",
+        "lemma": "desdeño",
+        "definition": "Desprecio o desdén.",
+        "type": "empieza",
+        "letter": "d"
+      },
+      {
+        "id": "30232",
+        "lemma": "extravagante",
+        "definition": "Que es muy llamativo o excesivo.",
+        "type": "empieza",
+        "letter": "e"
+      },
+      {
+        "id": "40226",
+        "lemma": "lignificar",
+        "definition": "Convertir algo en madera.",
+        "type": "contiene",
+        "letter": "f"
+      },
+      {
+        "id": "48562",
+        "lemma": "pegásides",
+        "definition": "Mitológicas caballeras aladas.",
+        "type": "contiene",
+        "letter": "g"
+      },
+      {
+        "id": "35818",
+        "lemma": "horripilar",
+        "definition": "Poner los pelos de punta.",
+        "type": "empieza",
+        "letter": "h"
+      },
+      {
+        "id": "23871",
+        "lemma": "dimensión",
+        "definition": "una medida de la longitud, anchura y altura de un objeto.",
+        "type": "contiene",
+        "letter": "i"
+      },
+      {
+        "id": "09184",
+        "lemma": "berenjena",
+        "definition": "una hortaliza de color morado oscuro con forma alargada.",
+        "type": "contiene",
+        "letter": "j"
+      },
+      {
+        "id": "39179",
+        "lemma": "kivi",
+        "definition": "El kivi es una fruta pequeña y redonda de color verde con una piel rugosa y una pulpa dulce y jugosa.",
+        "type": "empieza",
+        "letter": "k"
+      },
+      {
+        "id": "58963",
+        "lemma": "socollar",
+        "definition": "El socollar es una prenda de vestir que cubre el cuello.",
+        "type": "contiene",
+        "letter": "l"
+      },
+      {
+        "id": "09519",
+        "lemma": "biorritmo",
+        "definition": "Un patrón de energía física, emocional y mental que se cree que se repite cada 23 días.",
+        "type": "contiene",
+        "letter": "m"
+      },
+      {
+        "id": "45014",
+        "lemma": "nacionalista",
+        "definition": "Persona que cree en la unidad y la independencia de su país.",
+        "type": "empieza",
+        "letter": "n"
+      },
+      {
+        "id": "45909",
+        "lemma": "ñandú",
+        "definition": "Ave de la familia de los ñandúes, de gran tamaño y con plumas grises y marrones.",
+        "type": "empieza",
+        "letter": "ñ"
+      },
+      {
+        "id": "46873",
+        "lemma": "otero",
+        "definition": "Una pequeña colina con una ladera suave.",
+        "type": "empieza",
+        "letter": "o"
+      },
+      {
+        "id": "33524",
+        "lemma": "golpazo",
+        "definition": "Un golpe fuerte o una sacudida.",
+        "type": "contiene",
+        "letter": "p"
+      },
+      {
+        "id": "15347",
+        "lemma": "chisquero",
+        "definition": "Utensilio para encender fuego.",
+        "type": "contiene",
+        "letter": "q"
+      },
+      {
+        "id": "64659",
+        "lemma": "ventolera",
+        "definition": "Acción de ventear.",
+        "type": "contiene",
+        "letter": "r"
+      },
+      {
+        "id": "06613",
+        "lemma": "asadura",
+        "definition": "Parte comestible de un animal, generalmente de la carne.",
+        "type": "contiene",
+        "letter": "s"
+      },
+      {
+        "id": "62749",
+        "lemma": "trapa",
+        "definition": "Acción de trabar una pelea.",
+        "type": "empieza",
+        "letter": "t"
+      },
+      {
+        "id": "56557",
+        "lemma": "rugar",
+        "definition": "pedir con insistencia.",
+        "type": "contiene",
+        "letter": "u"
+      },
+      {
+        "id": "64921",
+        "lemma": "viada",
+        "definition": "Acción de pasar de un lugar a otro.",
+        "type": "empieza",
+        "letter": "v"
+      },
+      {
+        "id": "65567",
+        "lemma": "windsurf",
+        "definition": "Es un deporte acuático que se practica sobre una tabla de surf con una vela.",
+        "type": "empieza",
+        "letter": "w"
+      },
+      {
+        "id": "37133",
+        "lemma": "inexorablemente",
+        "definition": "Sin misericordia.",
+        "type": "contiene",
+        "letter": "x"
+      },
+      {
+        "id": "08990",
+        "lemma": "bayuca",
+        "definition": "Barca pequeña que se usa para transportar personas y mercancías.",
+        "type": "contiene",
+        "letter": "y"
+      },
+      {
+        "id": "65846",
+        "lemma": "zafada",
+        "definition": "Acción o movimiento brusco.",
+        "type": "empieza",
+        "letter": "z"
+      }
+    ]
   }
 ]
