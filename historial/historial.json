@@ -58004,5 +58004,199 @@
         "letter": "z"
       }
     ]
+  },
+  {
+    "date": "2026-12-04",
+    "words": [
+      {
+        "id": "07392",
+        "lemma": "audiología",
+        "definition": "una rama de la medicina que se ocupa del estudio, diagnóstico, tratamiento y prevención de los trastornos auditivos.",
+        "type": "empieza",
+        "letter": "a"
+      },
+      {
+        "id": "10665",
+        "lemma": "bufador",
+        "definition": "Persona que toca el bufe.",
+        "type": "empieza",
+        "letter": "b"
+      },
+      {
+        "id": "10958",
+        "lemma": "cabécar",
+        "definition": "Una lengua hablada por los indígenas de Costa Rica.",
+        "type": "empieza",
+        "letter": "c"
+      },
+      {
+        "id": "23128",
+        "lemma": "despoblación",
+        "definition": "El proceso de disminución de la población de un área determinada.",
+        "type": "empieza",
+        "letter": "d"
+      },
+      {
+        "id": "02536",
+        "lemma": "albaricoque",
+        "definition": "Fruta de la familia de las rosáceas, de color amarillo anaranjado, con una carne dulce y jugosa.",
+        "type": "contiene",
+        "letter": "e"
+      },
+      {
+        "id": "31487",
+        "lemma": "fluidez",
+        "definition": "La fluidez es la capacidad de moverse con facilidad y sin esfuerzo.",
+        "type": "empieza",
+        "letter": "f"
+      },
+      {
+        "id": "33389",
+        "lemma": "glicol",
+        "definition": "Compuesto orgánico que se usa como antigélido.",
+        "type": "empieza",
+        "letter": "g"
+      },
+      {
+        "id": "14960",
+        "lemma": "cheyene",
+        "definition": "Perteneciente a la tribu Cheyenne",
+        "type": "contiene",
+        "letter": "h"
+      },
+      {
+        "id": "38265",
+        "lemma": "irremisible",
+        "definition": "Que no se puede evitar.",
+        "type": "empieza",
+        "letter": "i"
+      },
+      {
+        "id": "02093",
+        "lemma": "aguijoneamiento",
+        "definition": "acción de presionar o estimular a alguien o algo.",
+        "type": "contiene",
+        "letter": "j"
+      },
+      {
+        "id": "54834",
+        "lemma": "remake",
+        "definition": "Un remake es una versión nueva de una película, libro o canción que ya existía previamente.",
+        "type": "contiene",
+        "letter": "k"
+      },
+      {
+        "id": "39837",
+        "lemma": "légano",
+        "definition": "Animal de la familia de los cánidos de la subfamilia de los lobos.",
+        "type": "empieza",
+        "letter": "l"
+      },
+      {
+        "id": "62810",
+        "lemma": "trascendentalismo",
+        "definition": "Filosofía que afirma que la verdad se encuentra más allá de la experiencia sensorial.",
+        "type": "contiene",
+        "letter": "m"
+      },
+      {
+        "id": "44992",
+        "lemma": "naboría",
+        "definition": "Multitud o cantidad abundante de personas.",
+        "type": "empieza",
+        "letter": "n"
+      },
+      {
+        "id": "45922",
+        "lemma": "ñañiguismo",
+        "definition": "Estilo de vida caracterizado por el uso excesivo de la lengua vernácula.",
+        "type": "empieza",
+        "letter": "ñ"
+      },
+      {
+        "id": "46635",
+        "lemma": "organista",
+        "definition": "Un organista es un músico que toca el órgano.",
+        "type": "empieza",
+        "letter": "o"
+      },
+      {
+        "id": "12428",
+        "lemma": "capingo",
+        "definition": "Una subespecie de ave.",
+        "type": "contiene",
+        "letter": "p"
+      },
+      {
+        "id": "08531",
+        "lemma": "baquetazo",
+        "definition": "Golpe dado con un baquete.",
+        "type": "contiene",
+        "letter": "q"
+      },
+      {
+        "id": "33762",
+        "lemma": "grandez",
+        "definition": "Estatura o tamaño.",
+        "type": "contiene",
+        "letter": "r"
+      },
+      {
+        "id": "50325",
+        "lemma": "plastificar",
+        "definition": "recubrir con plástico.",
+        "type": "contiene",
+        "letter": "s"
+      },
+      {
+        "id": "11743",
+        "lemma": "calurosamente",
+        "definition": "Con afecto, entusiasmo y calidez.",
+        "type": "contiene",
+        "letter": "t"
+      },
+      {
+        "id": "64083",
+        "lemma": "utopismo",
+        "definition": "Doctrina o sistema político que propone la creación de una sociedad ideal.",
+        "type": "empieza",
+        "letter": "u"
+      },
+      {
+        "id": "27791",
+        "lemma": "equívocamente",
+        "definition": "Ambiguamente.",
+        "type": "contiene",
+        "letter": "v"
+      },
+      {
+        "id": "57261",
+        "lemma": "sándwich",
+        "definition": "Un sándwich es una comida compuesta por dos rebanadas de pan y un relleno entre ellas.",
+        "type": "contiene",
+        "letter": "w"
+      },
+      {
+        "id": "30120",
+        "lemma": "expresar",
+        "definition": "manifestar algo de forma clara",
+        "type": "contiene",
+        "letter": "x"
+      },
+      {
+        "id": "42574",
+        "lemma": "mayoradgo",
+        "definition": "Mayoradgo es un título nobiliario otorgado por el rey.",
+        "type": "contiene",
+        "letter": "y"
+      },
+      {
+        "id": "66212",
+        "lemma": "zoopsicología",
+        "definition": "Estudio de la conducta animal.",
+        "type": "empieza",
+        "letter": "z"
+      }
+    ]
   }
 ]
