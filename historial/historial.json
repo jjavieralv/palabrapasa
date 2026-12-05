@@ -58198,5 +58198,199 @@
         "letter": "z"
       }
     ]
+  },
+  {
+    "date": "2026-12-05",
+    "words": [
+      {
+        "id": "02256",
+        "lemma": "airón",
+        "definition": "Un ave acuática grande, con plumas grises y un pico grande y curvado.",
+        "type": "empieza",
+        "letter": "a"
+      },
+      {
+        "id": "63375",
+        "lemma": "tromba",
+        "definition": "una columna de aire que se mueve muy rápidamente desde la tierra hacia el cielo.",
+        "type": "contiene",
+        "letter": "b"
+      },
+      {
+        "id": "13381",
+        "lemma": "casuariforme",
+        "definition": "Que se asemeja a una avestruz.",
+        "type": "empieza",
+        "letter": "c"
+      },
+      {
+        "id": "39047",
+        "lemma": "juraduría",
+        "definition": "Función de los miembros de un jurado.",
+        "type": "contiene",
+        "letter": "d"
+      },
+      {
+        "id": "27530",
+        "lemma": "envacar",
+        "definition": "Colocar cosas en una bolsa.",
+        "type": "empieza",
+        "letter": "e"
+      },
+      {
+        "id": "31173",
+        "lemma": "filoxera",
+        "definition": "una plaga de insectos que destruyen las vides.",
+        "type": "empieza",
+        "letter": "f"
+      },
+      {
+        "id": "18108",
+        "lemma": "contingentemente",
+        "definition": "de manera contingente.",
+        "type": "contiene",
+        "letter": "g"
+      },
+      {
+        "id": "35255",
+        "lemma": "hierogamia",
+        "definition": "Una unión sagrada entre un hombre y una mujer.",
+        "type": "empieza",
+        "letter": "h"
+      },
+      {
+        "id": "35704",
+        "lemma": "honoríficamente",
+        "definition": "con honor.",
+        "type": "contiene",
+        "letter": "i"
+      },
+      {
+        "id": "48758",
+        "lemma": "pendejear",
+        "definition": "Actuar como un tonto.",
+        "type": "contiene",
+        "letter": "j"
+      },
+      {
+        "id": "33326",
+        "lemma": "ginkgo",
+        "definition": "El ginkgo es un árbol de hoja caduca con hojas en forma de abanico.",
+        "type": "contiene",
+        "letter": "k"
+      },
+      {
+        "id": "28647",
+        "lemma": "espalar",
+        "definition": "Propagar algo rápidamente.",
+        "type": "contiene",
+        "letter": "l"
+      },
+      {
+        "id": "64456",
+        "lemma": "vegetalismo",
+        "definition": "El vegetalismo es una práctica religiosa ancestral que busca conectar a los seres humanos con la naturaleza a través de la veneración de la Madre Tierra.",
+        "type": "contiene",
+        "letter": "m"
+      },
+      {
+        "id": "45331",
+        "lemma": "negundo",
+        "definition": "Árbol de la familia de las moráceas.",
+        "type": "empieza",
+        "letter": "n"
+      },
+      {
+        "id": "45909",
+        "lemma": "ñandú",
+        "definition": "Ave de la familia de los ñandúes, de gran tamaño y con plumas grises y marrones.",
+        "type": "empieza",
+        "letter": "ñ"
+      },
+      {
+        "id": "46087",
+        "lemma": "ocal",
+        "definition": "Pequeño hueco o abertura.",
+        "type": "empieza",
+        "letter": "o"
+      },
+      {
+        "id": "22999",
+        "lemma": "despejar",
+        "definition": "Limpiar, deshacerse de algo.",
+        "type": "contiene",
+        "letter": "p"
+      },
+      {
+        "id": "52929",
+        "lemma": "quilombo",
+        "definition": "Confusión o desorden.",
+        "type": "empieza",
+        "letter": "q"
+      },
+      {
+        "id": "53521",
+        "lemma": "rascazón",
+        "definition": "Persona astuta que consigue lo que quiere con engaños.",
+        "type": "empieza",
+        "letter": "r"
+      },
+      {
+        "id": "28978",
+        "lemma": "esporo",
+        "definition": "Célula reproductora pequeña, aislada o en grupo, que se encuentra en algunos organismos vivos.",
+        "type": "contiene",
+        "letter": "s"
+      },
+      {
+        "id": "25045",
+        "lemma": "elemental",
+        "definition": "Que se refiere a los elementos básicos de algo.",
+        "type": "contiene",
+        "letter": "t"
+      },
+      {
+        "id": "63803",
+        "lemma": "uchu",
+        "definition": "Una planta medicinal.",
+        "type": "empieza",
+        "letter": "u"
+      },
+      {
+        "id": "64953",
+        "lemma": "vicaría",
+        "definition": "Una vicaría es una oficina eclesiástica o un cargo eclesiástico.",
+        "type": "empieza",
+        "letter": "v"
+      },
+      {
+        "id": "53722",
+        "lemma": "reality show",
+        "definition": "Un reality show es un programa de televisión que muestra la vida real de personas o grupos de personas.",
+        "type": "contiene",
+        "letter": "w"
+      },
+      {
+        "id": "65572",
+        "lemma": "x",
+        "definition": "X es una letra del alfabeto.",
+        "type": "empieza",
+        "letter": "x"
+      },
+      {
+        "id": "33053",
+        "lemma": "gay",
+        "definition": "Persona que se siente atraída por personas del mismo sexo.",
+        "type": "contiene",
+        "letter": "y"
+      },
+      {
+        "id": "65819",
+        "lemma": "zabuqueo",
+        "definition": "el acto de revolver algo con un palo",
+        "type": "empieza",
+        "letter": "z"
+      }
+    ]
   }
 ]
