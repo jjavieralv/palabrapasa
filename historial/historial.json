@@ -58392,5 +58392,199 @@
         "letter": "z"
       }
     ]
+  },
+  {
+    "date": "2026-12-06",
+    "words": [
+      {
+        "id": "00819",
+        "lemma": "acierto",
+        "definition": "un acontecimiento exitoso.",
+        "type": "empieza",
+        "letter": "a"
+      },
+      {
+        "id": "12408",
+        "lemma": "capibara",
+        "definition": "Un mamífero semiacuático de la familia de los roedores que vive en América del Sur.",
+        "type": "contiene",
+        "letter": "b"
+      },
+      {
+        "id": "26267",
+        "lemma": "encuartelar",
+        "definition": "acuartelar.",
+        "type": "contiene",
+        "letter": "c"
+      },
+      {
+        "id": "21590",
+        "lemma": "descabellamiento",
+        "definition": "Acción de hacer algo que es absurdo o que carece de sentido.",
+        "type": "empieza",
+        "letter": "d"
+      },
+      {
+        "id": "25621",
+        "lemma": "empireuma",
+        "definition": "Empresa que controla una gran cantidad de negocios.",
+        "type": "empieza",
+        "letter": "e"
+      },
+      {
+        "id": "32972",
+        "lemma": "gaseiforme",
+        "definition": "Que tiene la forma de un gas.",
+        "type": "contiene",
+        "letter": "f"
+      },
+      {
+        "id": "29153",
+        "lemma": "estagirita",
+        "definition": "Estagirita, que sigue los principios de la filosofía de Aristóteles.",
+        "type": "contiene",
+        "letter": "g"
+      },
+      {
+        "id": "11300",
+        "lemma": "cagarrache",
+        "definition": "Un cagarrache es una barra de hierro con una cabeza de martillo en un extremo y una punta afilada en el otro.",
+        "type": "contiene",
+        "letter": "h"
+      },
+      {
+        "id": "05478",
+        "lemma": "apolillamiento",
+        "definition": "Desintegración de una cultura debido al contacto con otra.",
+        "type": "contiene",
+        "letter": "i"
+      },
+      {
+        "id": "38696",
+        "lemma": "jeque",
+        "definition": "un líder religioso o político en una comunidad árabe.",
+        "type": "empieza",
+        "letter": "j"
+      },
+      {
+        "id": "39191",
+        "lemma": "krausista",
+        "definition": "Seguidor del filósofo checo Jan Hus.",
+        "type": "empieza",
+        "letter": "k"
+      },
+      {
+        "id": "40098",
+        "lemma": "liberación",
+        "definition": "La acción de liberar o liberarse de algo.",
+        "type": "empieza",
+        "letter": "l"
+      },
+      {
+        "id": "05811",
+        "lemma": "arboriforme",
+        "definition": "en forma de árbol.",
+        "type": "contiene",
+        "letter": "m"
+      },
+      {
+        "id": "28499",
+        "lemma": "esencialismo",
+        "definition": "Doctrina filosófica que se basa en la búsqueda de la esencia de las cosas.",
+        "type": "contiene",
+        "letter": "n"
+      },
+      {
+        "id": "45942",
+        "lemma": "ñoñería",
+        "definition": "Actitud ingenua y tonta.",
+        "type": "empieza",
+        "letter": "ñ"
+      },
+      {
+        "id": "53986",
+        "lemma": "recetario",
+        "definition": "un libro de recetas.",
+        "type": "contiene",
+        "letter": "o"
+      },
+      {
+        "id": "48071",
+        "lemma": "paseadero",
+        "definition": "una persona que acompaña a otra mientras ésta pasea.",
+        "type": "empieza",
+        "letter": "p"
+      },
+      {
+        "id": "66277",
+        "lemma": "zumaque",
+        "definition": "Un árbol de la familia de las rutáceas, usado para hacer aceite.",
+        "type": "contiene",
+        "letter": "q"
+      },
+      {
+        "id": "55516",
+        "lemma": "restañar",
+        "definition": "cerrar una herida con una costra;",
+        "type": "empieza",
+        "letter": "r"
+      },
+      {
+        "id": "64402",
+        "lemma": "vasito",
+        "definition": "Recipiente pequeño para servir algún líquido.",
+        "type": "contiene",
+        "letter": "s"
+      },
+      {
+        "id": "61840",
+        "lemma": "tiratacos",
+        "definition": "Una persona que es muy competitiva.",
+        "type": "empieza",
+        "letter": "t"
+      },
+      {
+        "id": "64085",
+        "lemma": "uva",
+        "definition": "fruta de color púrpura que crece en racimos.",
+        "type": "empieza",
+        "letter": "u"
+      },
+      {
+        "id": "63340",
+        "lemma": "trivium",
+        "definition": "El trivium es un conjunto de tres disciplinas académicas clásicas",
+        "type": "contiene",
+        "letter": "v"
+      },
+      {
+        "id": "53722",
+        "lemma": "reality show",
+        "definition": "Un reality show es un programa de televisión que muestra la vida real de personas o grupos de personas.",
+        "type": "contiene",
+        "letter": "w"
+      },
+      {
+        "id": "29984",
+        "lemma": "exinanición",
+        "definition": "acción y efecto de extinguir.",
+        "type": "contiene",
+        "letter": "x"
+      },
+      {
+        "id": "65632",
+        "lemma": "yale",
+        "definition": "Mamífero artiodáctilo de la familia de los rumiantes.",
+        "type": "empieza",
+        "letter": "y"
+      },
+      {
+        "id": "16153",
+        "lemma": "civilizar",
+        "definition": "Introducir costumbres y formas de vida propias de una sociedad organizada.",
+        "type": "contiene",
+        "letter": "z"
+      }
+    ]
   }
 ]
