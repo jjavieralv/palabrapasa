@@ -58586,5 +58586,199 @@
         "letter": "z"
       }
     ]
+  },
+  {
+    "date": "2026-12-07",
+    "words": [
+      {
+        "id": "02156",
+        "lemma": "ahijadero",
+        "definition": "Se refiere a una persona que actúa como padrino o madrina de un niño durante su bautizo.",
+        "type": "empieza",
+        "letter": "a"
+      },
+      {
+        "id": "10632",
+        "lemma": "bucheta",
+        "definition": "Pieza de hierro o acero con forma de U, usada para sujetar objetos.",
+        "type": "empieza",
+        "letter": "b"
+      },
+      {
+        "id": "12745",
+        "lemma": "cardancho",
+        "definition": "Una herramienta de carpintería usada para unir dos partes de madera.",
+        "type": "empieza",
+        "letter": "c"
+      },
+      {
+        "id": "51875",
+        "lemma": "proceridad",
+        "definition": "Generosidad y generosidad.",
+        "type": "contiene",
+        "letter": "d"
+      },
+      {
+        "id": "29702",
+        "lemma": "etiquetar",
+        "definition": "Asignar una etiqueta a algo.",
+        "type": "empieza",
+        "letter": "e"
+      },
+      {
+        "id": "31382",
+        "lemma": "fleme",
+        "definition": "Una actitud despreocupada y relajada.",
+        "type": "empieza",
+        "letter": "f"
+      },
+      {
+        "id": "03501",
+        "lemma": "almotacenazgo",
+        "definition": "el cargo de un almotacén, un almacenista responsable de almacenar y distribuir productos.",
+        "type": "contiene",
+        "letter": "g"
+      },
+      {
+        "id": "52866",
+        "lemma": "quichua",
+        "definition": "Una lengua amerindia originaria de los Andes",
+        "type": "contiene",
+        "letter": "h"
+      },
+      {
+        "id": "37336",
+        "lemma": "ingreso",
+        "definition": "Entrada de dinero.",
+        "type": "empieza",
+        "letter": "i"
+      },
+      {
+        "id": "53762",
+        "lemma": "rebaja",
+        "definition": "Reducción de precio.",
+        "type": "contiene",
+        "letter": "j"
+      },
+      {
+        "id": "39173",
+        "lemma": "kirguiz",
+        "definition": "relativo a Kirguistán, un país de Asia Central.",
+        "type": "empieza",
+        "letter": "k"
+      },
+      {
+        "id": "26604",
+        "lemma": "englobar",
+        "definition": "Incluir muchas cosas en un solo concepto o lugar.",
+        "type": "contiene",
+        "letter": "l"
+      },
+      {
+        "id": "36886",
+        "lemma": "indebidamente",
+        "definition": "de manera incorrecta, inapropiada.",
+        "type": "contiene",
+        "letter": "m"
+      },
+      {
+        "id": "51518",
+        "lemma": "prensadura",
+        "definition": "Acción de prensar algo con fuerza.",
+        "type": "contiene",
+        "letter": "n"
+      },
+      {
+        "id": "14265",
+        "lemma": "cermeña",
+        "definition": "Fruta de un árbol de la familia de las anacardiáceas, de color rojo y forma ovalada.",
+        "type": "contiene",
+        "letter": "ñ"
+      },
+      {
+        "id": "46562",
+        "lemma": "oratorio",
+        "definition": "Un oratorio es una obra musical religiosa que se presenta en una iglesia.",
+        "type": "empieza",
+        "letter": "o"
+      },
+      {
+        "id": "49440",
+        "lemma": "petrarquista",
+        "definition": "aquel que sigue la poesía del poeta italiano Francesco Petrarca.",
+        "type": "empieza",
+        "letter": "p"
+      },
+      {
+        "id": "52960",
+        "lemma": "quinchada",
+        "definition": "Fiesta o reunión a la que acuden varias personas para comer y beber.",
+        "type": "empieza",
+        "letter": "q"
+      },
+      {
+        "id": "55725",
+        "lemma": "retrocuenta",
+        "definition": "El acto de pagar una deuda antes de la fecha de vencimiento.",
+        "type": "empieza",
+        "letter": "r"
+      },
+      {
+        "id": "58421",
+        "lemma": "simbolizar",
+        "definition": "Representar algo a través de un símbolo.",
+        "type": "empieza",
+        "letter": "s"
+      },
+      {
+        "id": "60841",
+        "lemma": "tayacán",
+        "definition": "Juego de niños en el que los participantes se colocan en un círculo y uno de ellos es el líder.",
+        "type": "empieza",
+        "letter": "t"
+      },
+      {
+        "id": "63875",
+        "lemma": "unánime",
+        "definition": "acuerdo general de todos los presentes.",
+        "type": "empieza",
+        "letter": "u"
+      },
+      {
+        "id": "64884",
+        "lemma": "vesperal",
+        "definition": "Relativo a la tarde, especialmente al último período de la tarde.",
+        "type": "empieza",
+        "letter": "v"
+      },
+      {
+        "id": "45229",
+        "lemma": "ndowé",
+        "definition": "palabra que se refiere a una persona con una actitud negativa.",
+        "type": "contiene",
+        "letter": "w"
+      },
+      {
+        "id": "30132",
+        "lemma": "expugnable",
+        "definition": "susceptible de ser conquistado o tomado por la fuerza.",
+        "type": "contiene",
+        "letter": "x"
+      },
+      {
+        "id": "65780",
+        "lemma": "yuraguano",
+        "definition": "Ave de la familia de los tucanes.",
+        "type": "empieza",
+        "letter": "y"
+      },
+      {
+        "id": "65956",
+        "lemma": "zampuzar",
+        "definition": "Limpiar con una esponja húmeda.",
+        "type": "empieza",
+        "letter": "z"
+      }
+    ]
   }
 ]
