@@ -58780,5 +58780,199 @@
         "letter": "z"
       }
     ]
+  },
+  {
+    "date": "2026-12-08",
+    "words": [
+      {
+        "id": "59313",
+        "lemma": "soportar",
+        "definition": "Sostener o aguantar algo o a alguien.",
+        "type": "contiene",
+        "letter": "a"
+      },
+      {
+        "id": "14237",
+        "lemma": "cerebrina",
+        "definition": "Pensamiento profundo, reflexivo y analítico.",
+        "type": "contiene",
+        "letter": "b"
+      },
+      {
+        "id": "35831",
+        "lemma": "horticultura",
+        "definition": "Técnica de cultivar plantas ornamentales, frutales y alimenticias.",
+        "type": "contiene",
+        "letter": "c"
+      },
+      {
+        "id": "21130",
+        "lemma": "desaborar",
+        "definition": "Quitar el sabor, desgustar.",
+        "type": "empieza",
+        "letter": "d"
+      },
+      {
+        "id": "30194",
+        "lemma": "extradición",
+        "definition": "El acto de entregar a una persona acusada o condenada por delitos a otro país.",
+        "type": "empieza",
+        "letter": "e"
+      },
+      {
+        "id": "30411",
+        "lemma": "falangeta",
+        "definition": "herramienta para medir o marcar.",
+        "type": "empieza",
+        "letter": "f"
+      },
+      {
+        "id": "42131",
+        "lemma": "mariguanza",
+        "definition": "Acción de comprar o vender mariguana.",
+        "type": "contiene",
+        "letter": "g"
+      },
+      {
+        "id": "35216",
+        "lemma": "hidronimia",
+        "definition": "Estudio de los nombres de las fuentes de agua, como los ríos, lagos y mares.",
+        "type": "empieza",
+        "letter": "h"
+      },
+      {
+        "id": "36492",
+        "lemma": "imprimante",
+        "definition": "Una impresora es un dispositivo electrónico que imprime documentos, imágenes y otros materiales en papel u otros materiales.",
+        "type": "empieza",
+        "letter": "i"
+      },
+      {
+        "id": "38508",
+        "lemma": "jaimito",
+        "definition": "una planta herbácea anual de la familia de las Papaveráceas.",
+        "type": "empieza",
+        "letter": "j"
+      },
+      {
+        "id": "63816",
+        "lemma": "ukelele",
+        "definition": "Un instrumento de cuerda originario de Hawái.",
+        "type": "contiene",
+        "letter": "k"
+      },
+      {
+        "id": "49223",
+        "lemma": "perrilla",
+        "definition": "Pequeño perro.",
+        "type": "contiene",
+        "letter": "l"
+      },
+      {
+        "id": "43169",
+        "lemma": "mesar",
+        "definition": "Cortar el cabello con tijeras.",
+        "type": "empieza",
+        "letter": "m"
+      },
+      {
+        "id": "16797",
+        "lemma": "colegialmente",
+        "definition": "de manera estudiantil",
+        "type": "contiene",
+        "letter": "n"
+      },
+      {
+        "id": "45931",
+        "lemma": "ñisca",
+        "definition": "un pequeño pez de agua dulce de la familia de los ciprinodontiformes.",
+        "type": "empieza",
+        "letter": "ñ"
+      },
+      {
+        "id": "46245",
+        "lemma": "ofuscación",
+        "definition": "La acción de ofuscar o desconcertar algo o alguien.",
+        "type": "empieza",
+        "letter": "o"
+      },
+      {
+        "id": "47810",
+        "lemma": "parcir",
+        "definition": "separar en partes.",
+        "type": "empieza",
+        "letter": "p"
+      },
+      {
+        "id": "60568",
+        "lemma": "tapesquillo",
+        "definition": "es un pequeño pájaro con plumaje gris y negro, que se encuentra en América del Sur.",
+        "type": "contiene",
+        "letter": "q"
+      },
+      {
+        "id": "50301",
+        "lemma": "plantillar",
+        "definition": "Hacer una plantilla o molde.",
+        "type": "contiene",
+        "letter": "r"
+      },
+      {
+        "id": "46859",
+        "lemma": "ostral",
+        "definition": "Cualquier molusco bivalvo.",
+        "type": "contiene",
+        "letter": "s"
+      },
+      {
+        "id": "63738",
+        "lemma": "turrar",
+        "definition": "Hacer ruido con la boca.",
+        "type": "empieza",
+        "letter": "t"
+      },
+      {
+        "id": "63912",
+        "lemma": "uniformidad",
+        "definition": "La uniformidad es el estado o característica de ser uniforme.",
+        "type": "empieza",
+        "letter": "u"
+      },
+      {
+        "id": "58895",
+        "lemma": "sobreveedor",
+        "definition": "Una persona que ofrece una cantidad excesiva de un producto o servicio a una tarifa más baja que los demás proveedores.",
+        "type": "contiene",
+        "letter": "v"
+      },
+      {
+        "id": "65556",
+        "lemma": "waterpolo",
+        "definition": "Deporte acuático en el que dos equipos compiten por meter un balón en una portería.",
+        "type": "empieza",
+        "letter": "w"
+      },
+      {
+        "id": "58191",
+        "lemma": "sextillo",
+        "definition": "Una unidad de medida de longitud equivalente a seis pies.",
+        "type": "contiene",
+        "letter": "x"
+      },
+      {
+        "id": "07834",
+        "lemma": "ayudantía",
+        "definition": "Una posición de apoyo a un profesor o investigador, generalmente para una tarea específica.",
+        "type": "contiene",
+        "letter": "y"
+      },
+      {
+        "id": "19397",
+        "lemma": "crianza",
+        "definition": "El proceso de cuidar y educar a un niño.",
+        "type": "contiene",
+        "letter": "z"
+      }
+    ]
   }
 ]
