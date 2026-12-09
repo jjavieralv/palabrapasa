@@ -58974,5 +58974,199 @@
         "letter": "z"
       }
     ]
+  },
+  {
+    "date": "2026-12-09",
+    "words": [
+      {
+        "id": "04383",
+        "lemma": "ancianidad",
+        "definition": "La ancianidad es el estado de ser anciano o viejo.",
+        "type": "empieza",
+        "letter": "a"
+      },
+      {
+        "id": "02643",
+        "lemma": "albugo",
+        "definition": "Una enfermedad ocular en la que los vasos sanguíneos del ojo se inflaman y se forman nubes blancas.",
+        "type": "contiene",
+        "letter": "b"
+      },
+      {
+        "id": "12052",
+        "lemma": "cancamurria",
+        "definition": "Una cancamurría es una olla grande de barro con una tapa, usada para cocinar alimentos.",
+        "type": "empieza",
+        "letter": "c"
+      },
+      {
+        "id": "18752",
+        "lemma": "coriandro",
+        "definition": "Una hierba aromática usada comúnmente en la cocina.",
+        "type": "contiene",
+        "letter": "d"
+      },
+      {
+        "id": "27017",
+        "lemma": "enrobinarse",
+        "definition": "cubrirse con una manta.",
+        "type": "empieza",
+        "letter": "e"
+      },
+      {
+        "id": "31991",
+        "lemma": "frecuentar",
+        "definition": "visitar con regularidad.",
+        "type": "empieza",
+        "letter": "f"
+      },
+      {
+        "id": "31824",
+        "lemma": "fotograma",
+        "definition": "una imagen individual de una película.",
+        "type": "contiene",
+        "letter": "g"
+      },
+      {
+        "id": "14624",
+        "lemma": "chancaca",
+        "definition": "una pasta dulce hecha de azúcar, canela y otras especias.",
+        "type": "contiene",
+        "letter": "h"
+      },
+      {
+        "id": "36479",
+        "lemma": "impresión",
+        "definition": "Copia de un documento o imagen.",
+        "type": "empieza",
+        "letter": "i"
+      },
+      {
+        "id": "61167",
+        "lemma": "tendajo",
+        "definition": "Lugar destinado para la venta de productos al por menor.",
+        "type": "contiene",
+        "letter": "j"
+      },
+      {
+        "id": "39196",
+        "lemma": "kufiya",
+        "definition": "Tela tradicional árabe.",
+        "type": "empieza",
+        "letter": "k"
+      },
+      {
+        "id": "00392",
+        "lemma": "abulagar",
+        "definition": "Hacer una oferta excesivamente alta para adquirir algo.",
+        "type": "contiene",
+        "letter": "l"
+      },
+      {
+        "id": "44849",
+        "lemma": "murallón",
+        "definition": "Muro de contención hecho de piedras para evitar deslizamientos de tierra.",
+        "type": "empieza",
+        "letter": "m"
+      },
+      {
+        "id": "44981",
+        "lemma": "nabal",
+        "definition": "grosero, ignorante y mal educado.",
+        "type": "empieza",
+        "letter": "n"
+      },
+      {
+        "id": "20087",
+        "lemma": "cumpleaños",
+        "definition": "Día en el que una persona celebra su aniversario.",
+        "type": "contiene",
+        "letter": "ñ"
+      },
+      {
+        "id": "11942",
+        "lemma": "camorrear",
+        "definition": "Ser deshonesto.",
+        "type": "contiene",
+        "letter": "o"
+      },
+      {
+        "id": "49605",
+        "lemma": "pichula",
+        "definition": "Una pequeña cantidad de algo.",
+        "type": "empieza",
+        "letter": "p"
+      },
+      {
+        "id": "58138",
+        "lemma": "sesquiplano",
+        "definition": "Aeronave con una envergadura de alas de 1,5 veces su longitud.",
+        "type": "contiene",
+        "letter": "q"
+      },
+      {
+        "id": "54984",
+        "lemma": "rendajo",
+        "definition": "Una herramienta usada para desgranar el grano.",
+        "type": "empieza",
+        "letter": "r"
+      },
+      {
+        "id": "59384",
+        "lemma": "sosa",
+        "definition": "Sin sabor ni gusto.",
+        "type": "empieza",
+        "letter": "s"
+      },
+      {
+        "id": "61030",
+        "lemma": "teleteatro",
+        "definition": "programa de televisión que representa obras de teatro.",
+        "type": "empieza",
+        "letter": "t"
+      },
+      {
+        "id": "63937",
+        "lemma": "universalizar",
+        "definition": "hacer algo común para todos.",
+        "type": "empieza",
+        "letter": "u"
+      },
+      {
+        "id": "40972",
+        "lemma": "luvia",
+        "definition": "Precipitación de agua en forma de gotas proveniente de las nubes.",
+        "type": "contiene",
+        "letter": "v"
+      },
+      {
+        "id": "65558",
+        "lemma": "wau",
+        "definition": "Expresión de admiración.",
+        "type": "empieza",
+        "letter": "w"
+      },
+      {
+        "id": "65596",
+        "lemma": "xocoatole",
+        "definition": "Bebida mexicana a base de chocolate.",
+        "type": "empieza",
+        "letter": "x"
+      },
+      {
+        "id": "65678",
+        "lemma": "yegüerío",
+        "definition": "Lugar donde se crían yegüas.",
+        "type": "empieza",
+        "letter": "y"
+      },
+      {
+        "id": "01595",
+        "lemma": "afervorizar",
+        "definition": "Aumentar el entusiasmo.",
+        "type": "contiene",
+        "letter": "z"
+      }
+    ]
   }
 ]
