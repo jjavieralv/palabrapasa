@@ -59168,5 +59168,199 @@
         "letter": "z"
       }
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "words": [
+      {
+        "id": "04125",
+        "lemma": "amollentadura",
+        "definition": "La amollentadura es una técnica de cocina en la que se usa un líquido para suavizar alimentos duros.",
+        "type": "empieza",
+        "letter": "a"
+      },
+      {
+        "id": "58846",
+        "lemma": "sobrepoblar",
+        "definition": "tener una población excesivamente grande.",
+        "type": "contiene",
+        "letter": "b"
+      },
+      {
+        "id": "18784",
+        "lemma": "cornelina",
+        "definition": "Una piedra preciosa de color rosa pálido.",
+        "type": "empieza",
+        "letter": "c"
+      },
+      {
+        "id": "15405",
+        "lemma": "choclotanda",
+        "definition": "Tejido de algodón con estampado de flores.",
+        "type": "contiene",
+        "letter": "d"
+      },
+      {
+        "id": "28934",
+        "lemma": "esplín",
+        "definition": "Una pequeña parte de algo, generalmente una prenda de vestir.",
+        "type": "empieza",
+        "letter": "e"
+      },
+      {
+        "id": "54382",
+        "lemma": "referente",
+        "definition": "adjetivo que se aplica a aquello que se refiere a algo.",
+        "type": "contiene",
+        "letter": "f"
+      },
+      {
+        "id": "34555",
+        "lemma": "güimba",
+        "definition": "Una actividad de juego de palabras entre dos personas.",
+        "type": "empieza",
+        "letter": "g"
+      },
+      {
+        "id": "05852",
+        "lemma": "archibebe",
+        "definition": "Una bolsa para transportar a un bebé",
+        "type": "contiene",
+        "letter": "h"
+      },
+      {
+        "id": "38230",
+        "lemma": "irreal",
+        "definition": "que no existe",
+        "type": "empieza",
+        "letter": "i"
+      },
+      {
+        "id": "22083",
+        "lemma": "desemparejar",
+        "definition": "separar los elementos que estaban unidos.",
+        "type": "contiene",
+        "letter": "j"
+      },
+      {
+        "id": "39151",
+        "lemma": "kilocaloría",
+        "definition": "Una unidad de energía equivalente a mil calorías.",
+        "type": "empieza",
+        "letter": "k"
+      },
+      {
+        "id": "55450",
+        "lemma": "respeluzar",
+        "definition": "asustar a alguien.",
+        "type": "contiene",
+        "letter": "l"
+      },
+      {
+        "id": "43242",
+        "lemma": "metalenguaje",
+        "definition": "lenguaje usado para hablar de otros lenguajes.",
+        "type": "empieza",
+        "letter": "m"
+      },
+      {
+        "id": "60878",
+        "lemma": "tecina",
+        "definition": "Una especie de insecto de la familia de los himenópteros, con una longitud de entre 10 y 20 mm.",
+        "type": "contiene",
+        "letter": "n"
+      },
+      {
+        "id": "45937",
+        "lemma": "ñola",
+        "definition": "una pequeña moneda de oro o plata.",
+        "type": "empieza",
+        "letter": "ñ"
+      },
+      {
+        "id": "46666",
+        "lemma": "orificia",
+        "definition": "Un agujero o abertura.",
+        "type": "empieza",
+        "letter": "o"
+      },
+      {
+        "id": "49994",
+        "lemma": "pirineísta",
+        "definition": "perteneciente o relativo a los Pirineos",
+        "type": "empieza",
+        "letter": "p"
+      },
+      {
+        "id": "52854",
+        "lemma": "quetzal",
+        "definition": "un ave tropical de América Central y del Sur considerada como un símbolo de libertad.",
+        "type": "empieza",
+        "letter": "q"
+      },
+      {
+        "id": "17771",
+        "lemma": "congregación",
+        "definition": "Una reunión de personas para un propósito común.",
+        "type": "contiene",
+        "letter": "r"
+      },
+      {
+        "id": "58511",
+        "lemma": "sinergia",
+        "definition": "Acción conjunta de dos o más elementos que produce un efecto mayor que la suma de los efectos individuales.",
+        "type": "empieza",
+        "letter": "s"
+      },
+      {
+        "id": "05524",
+        "lemma": "aportadero",
+        "definition": "lugar donde se pueden aportar recursos.",
+        "type": "contiene",
+        "letter": "t"
+      },
+      {
+        "id": "51687",
+        "lemma": "preternaturalizar",
+        "definition": "Hacer algo fuera de lo natural.",
+        "type": "contiene",
+        "letter": "u"
+      },
+      {
+        "id": "65537",
+        "lemma": "vulgarmente",
+        "definition": "de manera ordinaria o grosera.",
+        "type": "empieza",
+        "letter": "v"
+      },
+      {
+        "id": "53722",
+        "lemma": "reality show",
+        "definition": "Un reality show es un programa de televisión que muestra la vida real de personas o grupos de personas.",
+        "type": "contiene",
+        "letter": "w"
+      },
+      {
+        "id": "40493",
+        "lemma": "lixiviación",
+        "definition": "Proceso químico para extraer minerales de los materiales por medio de un líquido.",
+        "type": "contiene",
+        "letter": "x"
+      },
+      {
+        "id": "65617",
+        "lemma": "yagrumo",
+        "definition": "Árbol de la familia de las palmas, nativo de América Central.",
+        "type": "empieza",
+        "letter": "y"
+      },
+      {
+        "id": "30353",
+        "lemma": "factorización",
+        "definition": "Proceso matemático consistente en descomponer un número o una expresión algebraica en factores primos.",
+        "type": "contiene",
+        "letter": "z"
+      }
+    ]
   }
 ]
