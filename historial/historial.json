@@ -59362,5 +59362,199 @@
         "letter": "z"
       }
     ]
+  },
+  {
+    "date": "2026-12-11",
+    "words": [
+      {
+        "id": "02723",
+        "lemma": "alcantarillado",
+        "definition": "un sistema de tuberías que transporta aguas residuales de un lugar a otro.",
+        "type": "empieza",
+        "letter": "a"
+      },
+      {
+        "id": "14256",
+        "lemma": "ceriballo",
+        "definition": "una bola de hierro con una cadena.",
+        "type": "contiene",
+        "letter": "b"
+      },
+      {
+        "id": "16613",
+        "lemma": "coextenderse",
+        "definition": "Extenderse en dos direcciones al mismo tiempo.",
+        "type": "empieza",
+        "letter": "c"
+      },
+      {
+        "id": "11612",
+        "lemma": "calidez",
+        "definition": "Sensación de bienestar producida por el calor.",
+        "type": "contiene",
+        "letter": "d"
+      },
+      {
+        "id": "18562",
+        "lemma": "copete",
+        "definition": "Trago pequeño de bebida alcohólica.",
+        "type": "contiene",
+        "letter": "e"
+      },
+      {
+        "id": "31872",
+        "lemma": "fractura",
+        "definition": "Rota o quebradura de un hueso.",
+        "type": "empieza",
+        "letter": "f"
+      },
+      {
+        "id": "34242",
+        "lemma": "guardatimón",
+        "definition": "Persona que se encarga de vigilar una propiedad.",
+        "type": "empieza",
+        "letter": "g"
+      },
+      {
+        "id": "34588",
+        "lemma": "habitable",
+        "definition": "Un lugar donde la vida es posible.",
+        "type": "empieza",
+        "letter": "h"
+      },
+      {
+        "id": "63204",
+        "lemma": "trilladura",
+        "definition": "Acción de separar los granos de la espiga de un cereal mediante un trillo.",
+        "type": "contiene",
+        "letter": "i"
+      },
+      {
+        "id": "02273",
+        "lemma": "ajadura",
+        "definition": "Estado de algo que está desgastado o deteriorado.",
+        "type": "contiene",
+        "letter": "j"
+      },
+      {
+        "id": "39176",
+        "lemma": "kirsch",
+        "definition": "un licor destilado a partir de cerezas.",
+        "type": "empieza",
+        "letter": "k"
+      },
+      {
+        "id": "39866",
+        "lemma": "legumbre",
+        "definition": "Planta herbácea de fruto seco, comestible y nutritivo.",
+        "type": "empieza",
+        "letter": "l"
+      },
+      {
+        "id": "53495",
+        "lemma": "raramente",
+        "definition": "de modo raro.",
+        "type": "contiene",
+        "letter": "m"
+      },
+      {
+        "id": "25894",
+        "lemma": "encanamento",
+        "definition": "acción de encanar, es decir, colocar tuberías para transportar agua.",
+        "type": "contiene",
+        "letter": "n"
+      },
+      {
+        "id": "13743",
+        "lemma": "cañamar",
+        "definition": "Una extensión de terreno arenoso, arenoso y con vegetación baja.",
+        "type": "contiene",
+        "letter": "ñ"
+      },
+      {
+        "id": "38740",
+        "lemma": "jetazo",
+        "definition": "Golpe fuerte con la mirada.",
+        "type": "contiene",
+        "letter": "o"
+      },
+      {
+        "id": "55062",
+        "lemma": "repanchigarse",
+        "definition": "Doblarse para abrazar a alguien.",
+        "type": "contiene",
+        "letter": "p"
+      },
+      {
+        "id": "52947",
+        "lemma": "quimón",
+        "definition": "una pequeña cantidad de algo, generalmente dinero.",
+        "type": "empieza",
+        "letter": "q"
+      },
+      {
+        "id": "27208",
+        "lemma": "entelar",
+        "definition": "Cubrir con tejas la superficie de un techo.",
+        "type": "contiene",
+        "letter": "r"
+      },
+      {
+        "id": "28469",
+        "lemma": "escureta",
+        "definition": "Un lugar oscuro para almacenar algo.",
+        "type": "contiene",
+        "letter": "s"
+      },
+      {
+        "id": "19757",
+        "lemma": "cuatrimotor",
+        "definition": "Avión con cuatro motores.",
+        "type": "contiene",
+        "letter": "t"
+      },
+      {
+        "id": "63604",
+        "lemma": "tumbilla",
+        "definition": "Recipiente de madera generalmente redondo, con asas laterales, usado para transportar líquidos.",
+        "type": "contiene",
+        "letter": "u"
+      },
+      {
+        "id": "51723",
+        "lemma": "previdente",
+        "definition": "Persona que actúa con previsión para el futuro.",
+        "type": "contiene",
+        "letter": "v"
+      },
+      {
+        "id": "65560",
+        "lemma": "weber",
+        "definition": "Un weber es una unidad de medida que se utiliza para medir la magnitud de un campo magnético.",
+        "type": "empieza",
+        "letter": "w"
+      },
+      {
+        "id": "17270",
+        "lemma": "complixión",
+        "definition": "La complixión es una combinación de características físicas, temperamento y otros aspectos de una persona.",
+        "type": "contiene",
+        "letter": "x"
+      },
+      {
+        "id": "65719",
+        "lemma": "yihad",
+        "definition": "Esfuerzo moral y espiritual islámico para defender la fe.",
+        "type": "empieza",
+        "letter": "y"
+      },
+      {
+        "id": "02070",
+        "lemma": "aguazol",
+        "definition": "El aguazol es una forma de lluvia ligera que cae en forma de finos hilillos.",
+        "type": "contiene",
+        "letter": "z"
+      }
+    ]
   }
 ]
