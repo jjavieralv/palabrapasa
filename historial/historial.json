@@ -59556,5 +59556,199 @@
         "letter": "z"
       }
     ]
+  },
+  {
+    "date": "2026-12-12",
+    "words": [
+      {
+        "id": "01506",
+        "lemma": "aerofotografía",
+        "definition": "Fotografía aérea",
+        "type": "empieza",
+        "letter": "a"
+      },
+      {
+        "id": "09875",
+        "lemma": "bol",
+        "definition": "Un recipiente redondo y profundo para contener líquidos o sólidos.",
+        "type": "empieza",
+        "letter": "b"
+      },
+      {
+        "id": "24741",
+        "lemma": "echadura",
+        "definition": "Acción de echar o despedir a alguien de un lugar.",
+        "type": "contiene",
+        "letter": "c"
+      },
+      {
+        "id": "23428",
+        "lemma": "desvelizar",
+        "definition": "Revelar algo que estaba oculto.",
+        "type": "empieza",
+        "letter": "d"
+      },
+      {
+        "id": "25636",
+        "lemma": "emplastecer",
+        "definition": "Cubrir con una capa de yeso.",
+        "type": "empieza",
+        "letter": "e"
+      },
+      {
+        "id": "30694",
+        "lemma": "fatalidad",
+        "definition": "Destino inexorable.",
+        "type": "empieza",
+        "letter": "f"
+      },
+      {
+        "id": "18138",
+        "lemma": "contraargumentación",
+        "definition": "Rebatir un argumento con otro argumento.",
+        "type": "contiene",
+        "letter": "g"
+      },
+      {
+        "id": "02144",
+        "lemma": "ahecho",
+        "definition": "Hecho o realizado.",
+        "type": "contiene",
+        "letter": "h"
+      },
+      {
+        "id": "37469",
+        "lemma": "inmovilizar",
+        "definition": "Detener el movimiento de algo.",
+        "type": "empieza",
+        "letter": "i"
+      },
+      {
+        "id": "38775",
+        "lemma": "jilmaestre",
+        "definition": "una persona que ejerce autoridad sobre un grupo de personas.",
+        "type": "empieza",
+        "letter": "j"
+      },
+      {
+        "id": "39170",
+        "lemma": "kion",
+        "definition": "Kion es una palabra usada como una exclamación para expresar entusiasmo o alegría.",
+        "type": "empieza",
+        "letter": "k"
+      },
+      {
+        "id": "40322",
+        "lemma": "lindazo",
+        "definition": "Lindazo es un término coloquial para describir a alguien que es muy atractivo o hermoso.",
+        "type": "empieza",
+        "letter": "l"
+      },
+      {
+        "id": "57781",
+        "lemma": "semejantemente",
+        "definition": "de una manera similar.",
+        "type": "contiene",
+        "letter": "m"
+      },
+      {
+        "id": "10646",
+        "lemma": "budinera",
+        "definition": "Una budinera es un recipiente para hornear budines.",
+        "type": "contiene",
+        "letter": "n"
+      },
+      {
+        "id": "45901",
+        "lemma": "ñácara",
+        "definition": "un recipiente hecho de barro para el almacenamiento de alimentos.",
+        "type": "empieza",
+        "letter": "ñ"
+      },
+      {
+        "id": "46263",
+        "lemma": "ojanco",
+        "definition": "Una planta herbácea de la familia de las compuestas.",
+        "type": "empieza",
+        "letter": "o"
+      },
+      {
+        "id": "15208",
+        "lemma": "chipé",
+        "definition": "Comida típica de América Latina hecha a base de maíz.",
+        "type": "contiene",
+        "letter": "p"
+      },
+      {
+        "id": "23225",
+        "lemma": "desquilar",
+        "definition": "Deshacer algo que estaba cosido.",
+        "type": "contiene",
+        "letter": "q"
+      },
+      {
+        "id": "30873",
+        "lemma": "feriante",
+        "definition": "Antiarrugas: Se refiere a un producto diseñado para reducir las arrugas en la piel.",
+        "type": "contiene",
+        "letter": "r"
+      },
+      {
+        "id": "12092",
+        "lemma": "cancionista",
+        "definition": "Persona que compone y canta canciones.",
+        "type": "contiene",
+        "letter": "s"
+      },
+      {
+        "id": "14091",
+        "lemma": "centelleo",
+        "definition": "El centelleo es un destello o parpadeo de luz.",
+        "type": "contiene",
+        "letter": "t"
+      },
+      {
+        "id": "43293",
+        "lemma": "meticulosidad",
+        "definition": "La cualidad de ser meticuloso o cuidadoso.",
+        "type": "contiene",
+        "letter": "u"
+      },
+      {
+        "id": "24261",
+        "lemma": "diverticulosis",
+        "definition": "Enfermedad en la que se forman bolsas o divertículos en la pared del intestino grueso.",
+        "type": "contiene",
+        "letter": "v"
+      },
+      {
+        "id": "65561",
+        "lemma": "wellingtonia",
+        "definition": "un árbol conocido como secuoya gigante, uno de los árboles más altos del mundo.",
+        "type": "empieza",
+        "letter": "w"
+      },
+      {
+        "id": "30184",
+        "lemma": "extorsión",
+        "definition": "Acto de obtener algo a través de la amenaza o el uso de la fuerza.",
+        "type": "contiene",
+        "letter": "x"
+      },
+      {
+        "id": "65709",
+        "lemma": "yesista",
+        "definition": "Un yesista es una persona que trabaja con yeso para producir objetos decorativos.",
+        "type": "empieza",
+        "letter": "y"
+      },
+      {
+        "id": "50257",
+        "lemma": "planazón",
+        "definition": "Una planazón es una extensa zona llana.",
+        "type": "contiene",
+        "letter": "z"
+      }
+    ]
   }
 ]
