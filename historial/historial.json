@@ -59750,5 +59750,199 @@
         "letter": "z"
       }
     ]
+  },
+  {
+    "date": "2026-12-13",
+    "words": [
+      {
+        "id": "02762",
+        "lemma": "alcazaba",
+        "definition": "Fortaleza militar.",
+        "type": "empieza",
+        "letter": "a"
+      },
+      {
+        "id": "09285",
+        "lemma": "betlehemita",
+        "definition": "Persona perteneciente a la Orden de Betlehemitas, una orden religiosa católica.",
+        "type": "empieza",
+        "letter": "b"
+      },
+      {
+        "id": "11191",
+        "lemma": "cachureo",
+        "definition": "Objeto que no sirve para nada.",
+        "type": "empieza",
+        "letter": "c"
+      },
+      {
+        "id": "23362",
+        "lemma": "destropar",
+        "definition": "romper algo en pedazos",
+        "type": "empieza",
+        "letter": "d"
+      },
+      {
+        "id": "29800",
+        "lemma": "evaporizar",
+        "definition": "transformar un líquido en vapor.",
+        "type": "empieza",
+        "letter": "e"
+      },
+      {
+        "id": "43611",
+        "lemma": "minifundio",
+        "definition": "Una pequeña finca agrícola.",
+        "type": "contiene",
+        "letter": "f"
+      },
+      {
+        "id": "34053",
+        "lemma": "guadra",
+        "definition": "Unidad de medida para líquidos.",
+        "type": "empieza",
+        "letter": "g"
+      },
+      {
+        "id": "34936",
+        "lemma": "hemopatía",
+        "definition": "Enfermedad relacionada con la sangre.",
+        "type": "empieza",
+        "letter": "h"
+      },
+      {
+        "id": "50669",
+        "lemma": "polidipsia",
+        "definition": "Es la necesidad de beber grandes cantidades de líquido.",
+        "type": "contiene",
+        "letter": "i"
+      },
+      {
+        "id": "38807",
+        "lemma": "jiquilete",
+        "definition": "una planta trepadora con flores amarillas.",
+        "type": "empieza",
+        "letter": "j"
+      },
+      {
+        "id": "36219",
+        "lemma": "ikastola",
+        "definition": "una escuela en el País Vasco donde se enseña en euskera.",
+        "type": "contiene",
+        "letter": "k"
+      },
+      {
+        "id": "06187",
+        "lemma": "arraclán",
+        "definition": "viento muy fuerte que sopla en la costa del Mar Negro.",
+        "type": "contiene",
+        "letter": "l"
+      },
+      {
+        "id": "44085",
+        "lemma": "mondaoídos",
+        "definition": "Persona que escucha con mucha atención.",
+        "type": "empieza",
+        "letter": "m"
+      },
+      {
+        "id": "23436",
+        "lemma": "desvergonzadamente",
+        "definition": "sin vergüenza.",
+        "type": "contiene",
+        "letter": "n"
+      },
+      {
+        "id": "41174",
+        "lemma": "madroñal",
+        "definition": "Una formación geológica que consiste en una colina con una cima redondeada.",
+        "type": "contiene",
+        "letter": "ñ"
+      },
+      {
+        "id": "46603",
+        "lemma": "orebce",
+        "definition": "Orebce es una palabra de origen griego que significa \"montaña\".",
+        "type": "empieza",
+        "letter": "o"
+      },
+      {
+        "id": "59934",
+        "lemma": "supervivir",
+        "definition": "sobrevivir.",
+        "type": "contiene",
+        "letter": "p"
+      },
+      {
+        "id": "14771",
+        "lemma": "chaquete",
+        "definition": "Una prenda de vestir con una sola pieza y sin mangas.",
+        "type": "contiene",
+        "letter": "q"
+      },
+      {
+        "id": "30598",
+        "lemma": "farfalá",
+        "definition": "palabra usada para referirse a una cantidad excesiva de algo.",
+        "type": "contiene",
+        "letter": "r"
+      },
+      {
+        "id": "42450",
+        "lemma": "matasanos",
+        "definition": "una persona que tiene conocimientos en medicina y en otras ciencias relacionadas.",
+        "type": "contiene",
+        "letter": "s"
+      },
+      {
+        "id": "61000",
+        "lemma": "telegrafista",
+        "definition": "Telegrafista es una persona que opera un equipo de telegrafía o un sistema de comunicación por cable.",
+        "type": "empieza",
+        "letter": "t"
+      },
+      {
+        "id": "63933",
+        "lemma": "univerbal",
+        "definition": "Que se expresa con una sola palabra.",
+        "type": "empieza",
+        "letter": "u"
+      },
+      {
+        "id": "65114",
+        "lemma": "vinagreta",
+        "definition": "Una mezcla de aceite, vinagre y especias",
+        "type": "empieza",
+        "letter": "v"
+      },
+      {
+        "id": "57261",
+        "lemma": "sándwich",
+        "definition": "Un sándwich es una comida compuesta por dos rebanadas de pan y un relleno entre ellas.",
+        "type": "contiene",
+        "letter": "w"
+      },
+      {
+        "id": "65592",
+        "lemma": "xilografía",
+        "definition": "Una técnica de grabado en madera que se usa para producir impresiones artísticas.",
+        "type": "empieza",
+        "letter": "x"
+      },
+      {
+        "id": "65685",
+        "lemma": "yemení",
+        "definition": "Relativo o perteneciente a Yemen.",
+        "type": "empieza",
+        "letter": "y"
+      },
+      {
+        "id": "03370",
+        "lemma": "almazara",
+        "definition": "Lugar donde se extrae aceite de oliva.",
+        "type": "contiene",
+        "letter": "z"
+      }
+    ]
   }
 ]
