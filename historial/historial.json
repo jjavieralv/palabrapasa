@@ -59944,5 +59944,199 @@
         "letter": "z"
       }
     ]
+  },
+  {
+    "date": "2026-12-15",
+    "words": [
+      {
+        "id": "03365",
+        "lemma": "almástiga",
+        "definition": "Una almástiga es una herramienta de metal con un mango y varias púas curvadas en la parte superior, usada para golpear los animales para controlarlos.",
+        "type": "empieza",
+        "letter": "a"
+      },
+      {
+        "id": "09847",
+        "lemma": "bogie",
+        "definition": "Carro de ferrocarril.",
+        "type": "empieza",
+        "letter": "b"
+      },
+      {
+        "id": "19142",
+        "lemma": "costarriqueñidad",
+        "definition": "El sentimiento de orgullo y patriotismo por ser costarricense.",
+        "type": "empieza",
+        "letter": "c"
+      },
+      {
+        "id": "00564",
+        "lemma": "accidentabilidad",
+        "definition": "La probabilidad de que un accidente ocurra.",
+        "type": "contiene",
+        "letter": "d"
+      },
+      {
+        "id": "25151",
+        "lemma": "embarajar",
+        "definition": "Complicar o entorpecer.",
+        "type": "empieza",
+        "letter": "e"
+      },
+      {
+        "id": "31648",
+        "lemma": "foralidad",
+        "definition": "Una regla o costumbre que debe seguirse para una situación o una actividad.",
+        "type": "empieza",
+        "letter": "f"
+      },
+      {
+        "id": "06192",
+        "lemma": "arraigamiento",
+        "definition": "la acción de establecerse firmemente en un lugar.",
+        "type": "contiene",
+        "letter": "g"
+      },
+      {
+        "id": "00781",
+        "lemma": "achucuyar",
+        "definition": "Hacer una cosa con mucha rapidez.",
+        "type": "contiene",
+        "letter": "h"
+      },
+      {
+        "id": "37853",
+        "lemma": "interferón",
+        "definition": "Una proteína producida por el sistema inmunológico para ayudar a combatir infecciones y enfermedades.",
+        "type": "empieza",
+        "letter": "i"
+      },
+      {
+        "id": "38536",
+        "lemma": "jalmero",
+        "definition": "Persona que trabaja en la fabricación de alfombras.",
+        "type": "empieza",
+        "letter": "j"
+      },
+      {
+        "id": "65630",
+        "lemma": "yak",
+        "definition": "Una especie de bovino originario de Asia Central.",
+        "type": "contiene",
+        "letter": "k"
+      },
+      {
+        "id": "39532",
+        "lemma": "lapacha",
+        "definition": "La lapacha es una bebida alcohólica tradicional preparada con maíz, miel y frutas.",
+        "type": "empieza",
+        "letter": "l"
+      },
+      {
+        "id": "07811",
+        "lemma": "axonometría",
+        "definition": "La axonometría es una técnica de representación gráfica en la que los objetos se dibujan en un plano y se proyectan desde un punto de vista aéreo.",
+        "type": "contiene",
+        "letter": "m"
+      },
+      {
+        "id": "30083",
+        "lemma": "explicablemente",
+        "definition": "de manera que puede ser explicada.",
+        "type": "contiene",
+        "letter": "n"
+      },
+      {
+        "id": "52716",
+        "lemma": "puñeta",
+        "definition": "Una puñeta es una pequeña bolsa de cuero usada para contener monedas.",
+        "type": "contiene",
+        "letter": "ñ"
+      },
+      {
+        "id": "46486",
+        "lemma": "opilación",
+        "definition": "acción de opilar.",
+        "type": "empieza",
+        "letter": "o"
+      },
+      {
+        "id": "47635",
+        "lemma": "papúa",
+        "definition": "una persona con el poder de controlar el fuego.",
+        "type": "empieza",
+        "letter": "p"
+      },
+      {
+        "id": "47194",
+        "lemma": "palenque",
+        "definition": "Un palenque es un recinto de madera o de piedra usado para celebrar reuniones y fiestas.",
+        "type": "contiene",
+        "letter": "q"
+      },
+      {
+        "id": "38775",
+        "lemma": "jilmaestre",
+        "definition": "una persona que ejerce autoridad sobre un grupo de personas.",
+        "type": "contiene",
+        "letter": "r"
+      },
+      {
+        "id": "38134",
+        "lemma": "investigar",
+        "definition": "Buscar información sobre algo.",
+        "type": "contiene",
+        "letter": "s"
+      },
+      {
+        "id": "20560",
+        "lemma": "declinante",
+        "definition": "Que disminuye gradualmente en número o en intensidad.",
+        "type": "contiene",
+        "letter": "t"
+      },
+      {
+        "id": "57724",
+        "lemma": "seguramiento",
+        "definition": "El acto de observar algo o a alguien.",
+        "type": "contiene",
+        "letter": "u"
+      },
+      {
+        "id": "65420",
+        "lemma": "volcán",
+        "definition": "Montaña formada por la erupción de lava y cenizas.",
+        "type": "empieza",
+        "letter": "v"
+      },
+      {
+        "id": "57262",
+        "lemma": "sandwichería",
+        "definition": "Un lugar donde se preparan y venden sándwiches.",
+        "type": "contiene",
+        "letter": "w"
+      },
+      {
+        "id": "20744",
+        "lemma": "deixis",
+        "definition": "La deixis es una figura retórica que consiste en la referencia a algo a través de la ubicación espacial o temporal.",
+        "type": "contiene",
+        "letter": "x"
+      },
+      {
+        "id": "10251",
+        "lemma": "boyada",
+        "definition": "Rebaño de animales.",
+        "type": "contiene",
+        "letter": "y"
+      },
+      {
+        "id": "65949",
+        "lemma": "zampalopresto",
+        "definition": "Persona que ejerce la función de zampalopresto.",
+        "type": "empieza",
+        "letter": "z"
+      }
+    ]
   }
 ]
