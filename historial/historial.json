@@ -60138,5 +60138,199 @@
         "letter": "z"
       }
     ]
+  },
+  {
+    "date": "2026-12-16",
+    "words": [
+      {
+        "id": "65524",
+        "lemma": "vulcanismo",
+        "definition": "Un proceso geológico que se caracteriza por la emisión de magma, gases volcánicos y cenizas desde una abertura en la tierra.",
+        "type": "contiene",
+        "letter": "a"
+      },
+      {
+        "id": "09028",
+        "lemma": "bebiata",
+        "definition": "Persona que bebe con exceso.",
+        "type": "empieza",
+        "letter": "b"
+      },
+      {
+        "id": "17253",
+        "lemma": "complemento",
+        "definition": "Aquello que se añade para completar algo.",
+        "type": "empieza",
+        "letter": "c"
+      },
+      {
+        "id": "20611",
+        "lemma": "decumbente",
+        "definition": "Que se recuesta.",
+        "type": "empieza",
+        "letter": "d"
+      },
+      {
+        "id": "29319",
+        "lemma": "esterilizar",
+        "definition": "Hacer que algo sea libre de gérmenes o microorganismos.",
+        "type": "empieza",
+        "letter": "e"
+      },
+      {
+        "id": "22390",
+        "lemma": "desfonde",
+        "definition": "Acción de abrir un hueco en algo.",
+        "type": "contiene",
+        "letter": "f"
+      },
+      {
+        "id": "22057",
+        "lemma": "desembragar",
+        "definition": "desconectar un mecanismo.",
+        "type": "contiene",
+        "letter": "g"
+      },
+      {
+        "id": "57804",
+        "lemma": "semicorchea",
+        "definition": "La semicorchea es una figura musical de duración intermedia entre la corchea y la negra.",
+        "type": "contiene",
+        "letter": "h"
+      },
+      {
+        "id": "37747",
+        "lemma": "intelectual",
+        "definition": "una persona con un alto nivel de conocimiento.",
+        "type": "empieza",
+        "letter": "i"
+      },
+      {
+        "id": "62562",
+        "lemma": "traje",
+        "definition": "Un conjunto de prendas de vestir para una ocasión específica.",
+        "type": "contiene",
+        "letter": "j"
+      },
+      {
+        "id": "39117",
+        "lemma": "kan",
+        "definition": "El kan es una unidad de medida japonesa equivalente aproximadamente a 3,3 litros.",
+        "type": "empieza",
+        "letter": "k"
+      },
+      {
+        "id": "49128",
+        "lemma": "perlé",
+        "definition": "Perla preciosa.",
+        "type": "contiene",
+        "letter": "l"
+      },
+      {
+        "id": "44553",
+        "lemma": "motilar",
+        "definition": "marcar con motas",
+        "type": "empieza",
+        "letter": "m"
+      },
+      {
+        "id": "60715",
+        "lemma": "tarlatana",
+        "definition": "Una tela de algodón muy fina y ligera.",
+        "type": "contiene",
+        "letter": "n"
+      },
+      {
+        "id": "05698",
+        "lemma": "apuñalear",
+        "definition": "Atacar con un cuchillo.",
+        "type": "contiene",
+        "letter": "ñ"
+      },
+      {
+        "id": "17397",
+        "lemma": "concentrar",
+        "definition": "Reunir en un lugar o en una cosa.",
+        "type": "contiene",
+        "letter": "o"
+      },
+      {
+        "id": "03563",
+        "lemma": "alopecia",
+        "definition": "una afección en la que hay una pérdida anormal de cabello.",
+        "type": "contiene",
+        "letter": "p"
+      },
+      {
+        "id": "52742",
+        "lemma": "quebramiento",
+        "definition": "Ruptura o rotura.",
+        "type": "empieza",
+        "letter": "q"
+      },
+      {
+        "id": "55827",
+        "lemma": "revestido",
+        "definition": "Cubierto con una capa de algo.",
+        "type": "empieza",
+        "letter": "r"
+      },
+      {
+        "id": "59902",
+        "lemma": "superlación",
+        "definition": "Acción de excederse en algo.",
+        "type": "empieza",
+        "letter": "s"
+      },
+      {
+        "id": "60708",
+        "lemma": "tarina",
+        "definition": "La tarina es un pequeño pájaro de color marrón oscuro con una cresta de plumas en la cabeza.",
+        "type": "empieza",
+        "letter": "t"
+      },
+      {
+        "id": "63968",
+        "lemma": "urape",
+        "definition": "Persona que es muy habladora.",
+        "type": "empieza",
+        "letter": "u"
+      },
+      {
+        "id": "38060",
+        "lemma": "intuitivamente",
+        "definition": "sin necesidad de razonamiento.",
+        "type": "contiene",
+        "letter": "v"
+      },
+      {
+        "id": "65558",
+        "lemma": "wau",
+        "definition": "Expresión de admiración.",
+        "type": "empieza",
+        "letter": "w"
+      },
+      {
+        "id": "10243",
+        "lemma": "box",
+        "definition": "pequeño compartimento para guardar cosas.",
+        "type": "contiene",
+        "letter": "x"
+      },
+      {
+        "id": "60846",
+        "lemma": "tayuyá",
+        "definition": "Una antigua tribu amerindia del noroeste de la Patagonia.",
+        "type": "contiene",
+        "letter": "y"
+      },
+      {
+        "id": "65915",
+        "lemma": "zamarrear",
+        "definition": "dar un golpe fuerte.",
+        "type": "empieza",
+        "letter": "z"
+      }
+    ]
   }
 ]
