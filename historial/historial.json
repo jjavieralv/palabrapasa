@@ -60332,5 +60332,199 @@
         "letter": "z"
       }
     ]
+  },
+  {
+    "date": "2026-12-17",
+    "words": [
+      {
+        "id": "27126",
+        "lemma": "ensimismarse",
+        "definition": "Encerrarse en uno mismo.",
+        "type": "contiene",
+        "letter": "a"
+      },
+      {
+        "id": "10219",
+        "lemma": "botiquería",
+        "definition": "Una tienda que vende medicinas y otros artículos de farmacia.",
+        "type": "empieza",
+        "letter": "b"
+      },
+      {
+        "id": "00531",
+        "lemma": "acarrear",
+        "definition": "transportar algo o a alguien.",
+        "type": "contiene",
+        "letter": "c"
+      },
+      {
+        "id": "24640",
+        "lemma": "dulceacuícola",
+        "definition": "Que vive en aguas dulces.",
+        "type": "empieza",
+        "letter": "d"
+      },
+      {
+        "id": "24982",
+        "lemma": "electoralismo",
+        "definition": "Doctrina o tendencia política que se basa en la obtención de votos para el triunfo de un partido.",
+        "type": "empieza",
+        "letter": "e"
+      },
+      {
+        "id": "62663",
+        "lemma": "transfigurar",
+        "definition": "Cambiar la apariencia de algo drásticamente.",
+        "type": "contiene",
+        "letter": "f"
+      },
+      {
+        "id": "33788",
+        "lemma": "granmense",
+        "definition": "Alguien que es originario o habitante de Granma, Cuba.",
+        "type": "empieza",
+        "letter": "g"
+      },
+      {
+        "id": "11169",
+        "lemma": "cachondeo",
+        "definition": "El acto de bromear con alguien.",
+        "type": "contiene",
+        "letter": "h"
+      },
+      {
+        "id": "36303",
+        "lemma": "imbunche",
+        "definition": "Una criatura mítica de la cultura mapuche que asusta a los niños para que se comporten.",
+        "type": "empieza",
+        "letter": "i"
+      },
+      {
+        "id": "05618",
+        "lemma": "apretujón",
+        "definition": "Acción de apretujar, es decir, de abrazar con fuerza a alguien.",
+        "type": "contiene",
+        "letter": "j"
+      },
+      {
+        "id": "19905",
+        "lemma": "cuentakilómetros",
+        "definition": "un dispositivo que se utiliza para medir la distancia recorrida por un vehículo.",
+        "type": "contiene",
+        "letter": "k"
+      },
+      {
+        "id": "40582",
+        "lemma": "llorera",
+        "definition": "persona que llora con facilidad.",
+        "type": "empieza",
+        "letter": "l"
+      },
+      {
+        "id": "43518",
+        "lemma": "militancia",
+        "definition": "Refers to political activism or involvement in a cause.",
+        "type": "empieza",
+        "letter": "m"
+      },
+      {
+        "id": "45347",
+        "lemma": "neneque",
+        "definition": "Persona tonta o ingenua.",
+        "type": "empieza",
+        "letter": "n"
+      },
+      {
+        "id": "45911",
+        "lemma": "ñandutí",
+        "definition": "Telaraña silvestre de la familia de los arácnidos conocida como Eriophoridae.",
+        "type": "empieza",
+        "letter": "ñ"
+      },
+      {
+        "id": "22724",
+        "lemma": "desmedro",
+        "definition": "El deterioro de la calidad o cantidad de algo.",
+        "type": "contiene",
+        "letter": "o"
+      },
+      {
+        "id": "47684",
+        "lemma": "parafrasear",
+        "definition": "Expresar una idea usando palabras diferentes sin cambiar el significado.",
+        "type": "empieza",
+        "letter": "p"
+      },
+      {
+        "id": "52944",
+        "lemma": "quimiosíntesis",
+        "definition": "La quimiosíntesis es el proceso por el cual algunos organismos producen energía a partir de la luz del sol y sustancias químicas.",
+        "type": "empieza",
+        "letter": "q"
+      },
+      {
+        "id": "53398",
+        "lemma": "rampollo",
+        "definition": "Rampollo es una planta trepadora con hojas y flores.",
+        "type": "empieza",
+        "letter": "r"
+      },
+      {
+        "id": "09248",
+        "lemma": "besamel",
+        "definition": "Salsa hecha con harina, mantequilla y leche.",
+        "type": "contiene",
+        "letter": "s"
+      },
+      {
+        "id": "59154",
+        "lemma": "solvatación",
+        "definition": "Acción y efecto de disolver.",
+        "type": "contiene",
+        "letter": "t"
+      },
+      {
+        "id": "63899",
+        "lemma": "unicolor",
+        "definition": "Que tiene un solo color.",
+        "type": "empieza",
+        "letter": "u"
+      },
+      {
+        "id": "64734",
+        "lemma": "verdecer",
+        "definition": "volverse verde.",
+        "type": "empieza",
+        "letter": "v"
+      },
+      {
+        "id": "65566",
+        "lemma": "wincha",
+        "definition": "Una polea con una cuerda enrollada en ella usada para elevar objetos pesados.",
+        "type": "empieza",
+        "letter": "w"
+      },
+      {
+        "id": "65596",
+        "lemma": "xocoatole",
+        "definition": "Bebida mexicana a base de chocolate.",
+        "type": "empieza",
+        "letter": "x"
+      },
+      {
+        "id": "65675",
+        "lemma": "yeguada",
+        "definition": "Lugar donde se crían caballos.",
+        "type": "empieza",
+        "letter": "y"
+      },
+      {
+        "id": "65826",
+        "lemma": "zacatal",
+        "definition": "El zacatal es un árbol de la familia de las leguminosas, con hojas grandes y redondas.",
+        "type": "empieza",
+        "letter": "z"
+      }
+    ]
   }
 ]
