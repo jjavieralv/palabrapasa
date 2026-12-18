@@ -60526,5 +60526,199 @@
         "letter": "z"
       }
     ]
+  },
+  {
+    "date": "2026-12-18",
+    "words": [
+      {
+        "id": "04489",
+        "lemma": "anemocordio",
+        "definition": "Un instrumento musical que toca con el viento.",
+        "type": "empieza",
+        "letter": "a"
+      },
+      {
+        "id": "37503",
+        "lemma": "innumerablemente",
+        "definition": "de manera incontable o innumerable.",
+        "type": "contiene",
+        "letter": "b"
+      },
+      {
+        "id": "63360",
+        "lemma": "trócola",
+        "definition": "Herramienta para abrir cerraduras.",
+        "type": "contiene",
+        "letter": "c"
+      },
+      {
+        "id": "17528",
+        "lemma": "condesa",
+        "definition": "Un título nobiliario usado en algunos países europeos.",
+        "type": "contiene",
+        "letter": "d"
+      },
+      {
+        "id": "26128",
+        "lemma": "encimar",
+        "definition": "Poner algo encima de otra cosa.",
+        "type": "empieza",
+        "letter": "e"
+      },
+      {
+        "id": "31962",
+        "lemma": "fraseología",
+        "definition": "el estudio de las frases y los modismos usados en una lengua.",
+        "type": "empieza",
+        "letter": "f"
+      },
+      {
+        "id": "05978",
+        "lemma": "argayo",
+        "definition": "Una tela de lana tejida con una trama de cinta.",
+        "type": "contiene",
+        "letter": "g"
+      },
+      {
+        "id": "04615",
+        "lemma": "anhidrita",
+        "definition": "Mineral de la clase de los sulfatos, que se presenta como un polvo blanco.",
+        "type": "contiene",
+        "letter": "h"
+      },
+      {
+        "id": "38010",
+        "lemma": "intransferible",
+        "definition": "Que no puede ser transferido o traspasado.",
+        "type": "empieza",
+        "letter": "i"
+      },
+      {
+        "id": "03277",
+        "lemma": "aljofifar",
+        "definition": "colocar una aljofifa para aislar el calor.",
+        "type": "contiene",
+        "letter": "j"
+      },
+      {
+        "id": "40751",
+        "lemma": "look",
+        "definition": "Estilo de vestimenta y apariencia que se usa para expresar personalidad.",
+        "type": "contiene",
+        "letter": "k"
+      },
+      {
+        "id": "39713",
+        "lemma": "lavadura",
+        "definition": "El acto de lavar algo.",
+        "type": "empieza",
+        "letter": "l"
+      },
+      {
+        "id": "19663",
+        "lemma": "cuaima",
+        "definition": "Una criatura mítica de la cultura indígena de Colombia.",
+        "type": "contiene",
+        "letter": "m"
+      },
+      {
+        "id": "45815",
+        "lemma": "noyó",
+        "definition": "Una forma de nadar en la que se impulsa el cuerpo con los brazos y las piernas.",
+        "type": "empieza",
+        "letter": "n"
+      },
+      {
+        "id": "42747",
+        "lemma": "mediopaño",
+        "definition": "Una prenda de vestir que cubre la mitad del cuerpo.",
+        "type": "contiene",
+        "letter": "ñ"
+      },
+      {
+        "id": "52908",
+        "lemma": "quijotismo",
+        "definition": "Una actitud idealista que se caracteriza por la lucha contra los problemas de la vida con una mentalidad optimista.",
+        "type": "contiene",
+        "letter": "o"
+      },
+      {
+        "id": "65749",
+        "lemma": "yoquepierdismo",
+        "definition": "actitud de no hacer nada.",
+        "type": "contiene",
+        "letter": "p"
+      },
+      {
+        "id": "07037",
+        "lemma": "ataquiza",
+        "definition": "una enfermedad infecciosa causada por un virus.",
+        "type": "contiene",
+        "letter": "q"
+      },
+      {
+        "id": "11584",
+        "lemma": "calesinero",
+        "definition": "un conductor de caballos.",
+        "type": "contiene",
+        "letter": "r"
+      },
+      {
+        "id": "59385",
+        "lemma": "sosacar",
+        "definition": "Extraer líquido con una sonda.",
+        "type": "empieza",
+        "letter": "s"
+      },
+      {
+        "id": "60585",
+        "lemma": "tapisca",
+        "definition": "tejido de lana para cubrir el suelo.",
+        "type": "empieza",
+        "letter": "t"
+      },
+      {
+        "id": "63786",
+        "lemma": "u",
+        "definition": "decimosegunda letra del alfabeto español.",
+        "type": "empieza",
+        "letter": "u"
+      },
+      {
+        "id": "64238",
+        "lemma": "validez",
+        "definition": "La calidad de ser válido.",
+        "type": "empieza",
+        "letter": "v"
+      },
+      {
+        "id": "42557",
+        "lemma": "maxwell",
+        "definition": "Unidad de medida para la intensidad de un campo magnético.",
+        "type": "contiene",
+        "letter": "w"
+      },
+      {
+        "id": "65585",
+        "lemma": "xeroteca",
+        "definition": "Una xeroteca es un lugar dedicado a la conservación de documentos antiguos y de gran valor histórico.",
+        "type": "empieza",
+        "letter": "x"
+      },
+      {
+        "id": "35872",
+        "lemma": "hoyanca",
+        "definition": "Una hoyanca es una depresión en el terreno, generalmente pequeña y redondeada.",
+        "type": "contiene",
+        "letter": "y"
+      },
+      {
+        "id": "65857",
+        "lemma": "zafira",
+        "definition": "Una zafira es una gema preciosa de color azul.",
+        "type": "empieza",
+        "letter": "z"
+      }
+    ]
   }
 ]
