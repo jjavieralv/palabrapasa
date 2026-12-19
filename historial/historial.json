@@ -60720,5 +60720,199 @@
         "letter": "z"
       }
     ]
+  },
+  {
+    "date": "2026-12-19",
+    "words": [
+      {
+        "id": "00779",
+        "lemma": "achucharse",
+        "definition": "Apretarse unos a otros.",
+        "type": "empieza",
+        "letter": "a"
+      },
+      {
+        "id": "09770",
+        "lemma": "bocamanga",
+        "definition": "Es una palabra española para referirse a una bolsa o bolsillo.",
+        "type": "empieza",
+        "letter": "b"
+      },
+      {
+        "id": "18753",
+        "lemma": "coribante",
+        "definition": "Una persona que se mueve con rapidez y destreza.",
+        "type": "empieza",
+        "letter": "c"
+      },
+      {
+        "id": "59731",
+        "lemma": "sudoriental",
+        "definition": "Relativo al sur de Oriente.",
+        "type": "contiene",
+        "letter": "d"
+      },
+      {
+        "id": "54686",
+        "lemma": "reincorporación",
+        "definition": "Acción de volver a unirse a una organización o a un grupo.",
+        "type": "contiene",
+        "letter": "e"
+      },
+      {
+        "id": "32175",
+        "lemma": "frutear",
+        "definition": "Cosechar frutos.",
+        "type": "empieza",
+        "letter": "f"
+      },
+      {
+        "id": "34138",
+        "lemma": "guantazo",
+        "definition": "Un guantazo es un golpe con el puño cerrado.",
+        "type": "empieza",
+        "letter": "g"
+      },
+      {
+        "id": "42822",
+        "lemma": "melarchía",
+        "definition": "Esta palabra se refiere a un estado de tristeza profunda y prolongada.",
+        "type": "contiene",
+        "letter": "h"
+      },
+      {
+        "id": "38113",
+        "lemma": "invento",
+        "definition": "Descubrimiento o creación de algo nuevo.",
+        "type": "empieza",
+        "letter": "i"
+      },
+      {
+        "id": "59257",
+        "lemma": "sonrojear",
+        "definition": "ruborizarse",
+        "type": "contiene",
+        "letter": "j"
+      },
+      {
+        "id": "09425",
+        "lemma": "bikini",
+        "definition": "Un tipo de traje de baño femenino que consiste en una parte superior y una inferior.",
+        "type": "contiene",
+        "letter": "k"
+      },
+      {
+        "id": "02557",
+        "lemma": "albañil",
+        "definition": "persona que trabaja en la construcción de edificios, muros, etc.",
+        "type": "contiene",
+        "letter": "l"
+      },
+      {
+        "id": "23576",
+        "lemma": "dezmatorio",
+        "definition": "Un lugar donde se realizan desmalezaciones.",
+        "type": "contiene",
+        "letter": "m"
+      },
+      {
+        "id": "18541",
+        "lemma": "copante",
+        "definition": "que se copa.",
+        "type": "contiene",
+        "letter": "n"
+      },
+      {
+        "id": "46897",
+        "lemma": "otraño",
+        "definition": "Extraño, desconocido.",
+        "type": "contiene",
+        "letter": "ñ"
+      },
+      {
+        "id": "46372",
+        "lemma": "omagua",
+        "definition": "pueblo indígena de la Amazonía colombiana.",
+        "type": "empieza",
+        "letter": "o"
+      },
+      {
+        "id": "49069",
+        "lemma": "perillo",
+        "definition": "El perillo es una raza de perro pequeño originario de España.",
+        "type": "empieza",
+        "letter": "p"
+      },
+      {
+        "id": "53042",
+        "lemma": "quiromante",
+        "definition": "Persona que adivina el futuro a partir de la lectura de la palma de la mano.",
+        "type": "empieza",
+        "letter": "q"
+      },
+      {
+        "id": "51915",
+        "lemma": "prodigiador",
+        "definition": "Un prodigiador es una persona con habilidades sobrenaturales.",
+        "type": "contiene",
+        "letter": "r"
+      },
+      {
+        "id": "59736",
+        "lemma": "suelazo",
+        "definition": "Gran descuento.",
+        "type": "empieza",
+        "letter": "s"
+      },
+      {
+        "id": "29175",
+        "lemma": "estameña",
+        "definition": "una antigua moneda de plata española.",
+        "type": "contiene",
+        "letter": "t"
+      },
+      {
+        "id": "63975",
+        "lemma": "urbanita",
+        "definition": "persona que vive en una ciudad.",
+        "type": "empieza",
+        "letter": "u"
+      },
+      {
+        "id": "64722",
+        "lemma": "verbosidad",
+        "definition": "hablar o escribir con demasiada palabras.",
+        "type": "empieza",
+        "letter": "v"
+      },
+      {
+        "id": "39199",
+        "lemma": "kuwaití",
+        "definition": "Relativo o perteneciente a Kuwait.",
+        "type": "contiene",
+        "letter": "w"
+      },
+      {
+        "id": "65583",
+        "lemma": "xerografía",
+        "definition": "Un proceso de copiado de documentos usando luz ultravioleta para transferir una imagen a una superficie fotoconductora.",
+        "type": "empieza",
+        "letter": "x"
+      },
+      {
+        "id": "65659",
+        "lemma": "yaro",
+        "definition": "Planta trepadora de la familia de las leguminosas.",
+        "type": "empieza",
+        "letter": "y"
+      },
+      {
+        "id": "66110",
+        "lemma": "zarza",
+        "definition": "Una zarza es un arbusto espinoso con ramas y hojas pequeñas.",
+        "type": "empieza",
+        "letter": "z"
+      }
+    ]
   }
 ]
