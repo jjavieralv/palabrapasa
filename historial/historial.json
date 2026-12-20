@@ -60914,5 +60914,199 @@
         "letter": "z"
       }
     ]
+  },
+  {
+    "date": "2026-12-20",
+    "words": [
+      {
+        "id": "39228",
+        "lemma": "laborío",
+        "definition": "Trabajo duro y constante.",
+        "type": "contiene",
+        "letter": "a"
+      },
+      {
+        "id": "61687",
+        "lemma": "timbrología",
+        "definition": "Estudio de los sellos y los timbres.",
+        "type": "contiene",
+        "letter": "b"
+      },
+      {
+        "id": "14726",
+        "lemma": "chapiar",
+        "definition": "Hablar con ligereza y sin sentido.",
+        "type": "empieza",
+        "letter": "c"
+      },
+      {
+        "id": "57655",
+        "lemma": "sed",
+        "definition": "Deseo de algo.",
+        "type": "contiene",
+        "letter": "d"
+      },
+      {
+        "id": "25493",
+        "lemma": "emparrandarse",
+        "definition": "unirse a otros.",
+        "type": "empieza",
+        "letter": "e"
+      },
+      {
+        "id": "31152",
+        "lemma": "filo",
+        "definition": "Es una herramienta afilada usada para cortar.",
+        "type": "empieza",
+        "letter": "f"
+      },
+      {
+        "id": "34160",
+        "lemma": "guarachar",
+        "definition": "Bailar guaracha.",
+        "type": "empieza",
+        "letter": "g"
+      },
+      {
+        "id": "35103",
+        "lemma": "hervencia",
+        "definition": "El acto de hacer algo con habilidad.",
+        "type": "empieza",
+        "letter": "h"
+      },
+      {
+        "id": "61868",
+        "lemma": "tisanuro",
+        "definition": "una planta medicinal.",
+        "type": "contiene",
+        "letter": "i"
+      },
+      {
+        "id": "38822",
+        "lemma": "jitar",
+        "definition": "escalar, trepar.",
+        "type": "empieza",
+        "letter": "j"
+      },
+      {
+        "id": "39117",
+        "lemma": "kan",
+        "definition": "El kan es una unidad de medida japonesa equivalente aproximadamente a 3,3 litros.",
+        "type": "empieza",
+        "letter": "k"
+      },
+      {
+        "id": "40742",
+        "lemma": "longuería",
+        "definition": "Una tienda que vende artículos de segunda mano.",
+        "type": "empieza",
+        "letter": "l"
+      },
+      {
+        "id": "57288",
+        "lemma": "sangrientamente",
+        "definition": "de una manera brutal y violenta.",
+        "type": "contiene",
+        "letter": "m"
+      },
+      {
+        "id": "45176",
+        "lemma": "naturalidad",
+        "definition": "característica de aquello que es natural.",
+        "type": "empieza",
+        "letter": "n"
+      },
+      {
+        "id": "32916",
+        "lemma": "garrapiñar",
+        "definition": "Picar con un garrapato.",
+        "type": "contiene",
+        "letter": "ñ"
+      },
+      {
+        "id": "57852",
+        "lemma": "semitismo",
+        "definition": "El semitismo es el conjunto de actitudes, opiniones o prácticas discriminatorias contra los judíos.",
+        "type": "contiene",
+        "letter": "o"
+      },
+      {
+        "id": "50784",
+        "lemma": "polvorizable",
+        "definition": "Que se puede pulverizar.",
+        "type": "empieza",
+        "letter": "p"
+      },
+      {
+        "id": "45556",
+        "lemma": "niqueladura",
+        "definition": "Un proceso de recubrimiento de metal con una capa de níquel.",
+        "type": "contiene",
+        "letter": "q"
+      },
+      {
+        "id": "56498",
+        "lemma": "rubeola",
+        "definition": "La rubeola es una enfermedad infecciosa causada por un virus de la familia de los paramixovirus.",
+        "type": "empieza",
+        "letter": "r"
+      },
+      {
+        "id": "05035",
+        "lemma": "antitrust",
+        "definition": "Medidas o leyes destinadas a evitar la concentración de poder en una empresa o grupo de empresas.",
+        "type": "contiene",
+        "letter": "s"
+      },
+      {
+        "id": "51744",
+        "lemma": "primariamente",
+        "definition": "principalmente.",
+        "type": "contiene",
+        "letter": "t"
+      },
+      {
+        "id": "63930",
+        "lemma": "unisonancia",
+        "definition": "una repetición de un sonido o palabra para enfatizar una idea.",
+        "type": "empieza",
+        "letter": "u"
+      },
+      {
+        "id": "17921",
+        "lemma": "conservar",
+        "definition": "mantener algo sin alterar.",
+        "type": "contiene",
+        "letter": "v"
+      },
+      {
+        "id": "57546",
+        "lemma": "sawali",
+        "definition": "Tipo de tejido de bambú muy fino.",
+        "type": "contiene",
+        "letter": "w"
+      },
+      {
+        "id": "65585",
+        "lemma": "xeroteca",
+        "definition": "Una xeroteca es un lugar dedicado a la conservación de documentos antiguos y de gran valor histórico.",
+        "type": "empieza",
+        "letter": "x"
+      },
+      {
+        "id": "07814",
+        "lemma": "ayaco",
+        "definition": "Una palabra de origen quechua que significa \"todos juntos\".",
+        "type": "contiene",
+        "letter": "y"
+      },
+      {
+        "id": "04023",
+        "lemma": "americanizar",
+        "definition": "adoptar costumbres o características de los Estados Unidos.",
+        "type": "contiene",
+        "letter": "z"
+      }
+    ]
   }
 ]
