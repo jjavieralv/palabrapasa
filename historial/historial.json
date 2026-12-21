@@ -61108,5 +61108,199 @@
         "letter": "z"
       }
     ]
+  },
+  {
+    "date": "2026-12-21",
+    "words": [
+      {
+        "id": "64098",
+        "lemma": "uvilla",
+        "definition": "Fruto del uvillo, un árbol de la familia de las anonáceas, de forma redonda y con una cascara dura.",
+        "type": "contiene",
+        "letter": "a"
+      },
+      {
+        "id": "10442",
+        "lemma": "brincadero",
+        "definition": "Lugar para saltar y jugar.",
+        "type": "empieza",
+        "letter": "b"
+      },
+      {
+        "id": "11730",
+        "lemma": "calta",
+        "definition": "Instrumento de pesca usado para atrapar pequeños peces.",
+        "type": "empieza",
+        "letter": "c"
+      },
+      {
+        "id": "24957",
+        "lemma": "ejidal",
+        "definition": "Un ejido es una forma de propiedad comunal de tierras que se encuentra en México y otros países de América Latina.",
+        "type": "contiene",
+        "letter": "d"
+      },
+      {
+        "id": "27162",
+        "lemma": "entablada",
+        "definition": "Acción de entablar una conversación o discusión.",
+        "type": "empieza",
+        "letter": "e"
+      },
+      {
+        "id": "31702",
+        "lemma": "formar",
+        "definition": "crear.",
+        "type": "empieza",
+        "letter": "f"
+      },
+      {
+        "id": "60822",
+        "lemma": "taumaturgia",
+        "definition": "La práctica de la magia para curar enfermedades o para realizar milagros.",
+        "type": "contiene",
+        "letter": "g"
+      },
+      {
+        "id": "15045",
+        "lemma": "chiflido",
+        "definition": "Un sonido agudo y penetrante.",
+        "type": "contiene",
+        "letter": "h"
+      },
+      {
+        "id": "15886",
+        "lemma": "cimbalista",
+        "definition": "Un músico que toca un cimbalo, un instrumento musical antiguo con dos platillos giratorios.",
+        "type": "contiene",
+        "letter": "i"
+      },
+      {
+        "id": "39086",
+        "lemma": "justiciador",
+        "definition": "Persona que defiende la justicia.",
+        "type": "empieza",
+        "letter": "j"
+      },
+      {
+        "id": "39114",
+        "lemma": "kabuki",
+        "definition": "Género teatral japonés.",
+        "type": "empieza",
+        "letter": "k"
+      },
+      {
+        "id": "08413",
+        "lemma": "balurde",
+        "definition": "Persona torpe y sin sentido común",
+        "type": "contiene",
+        "letter": "l"
+      },
+      {
+        "id": "42241",
+        "lemma": "marras",
+        "definition": "de la misma manera, de la misma forma.",
+        "type": "empieza",
+        "letter": "m"
+      },
+      {
+        "id": "45163",
+        "lemma": "natal",
+        "definition": "adjetivo para describir algo relacionado con el lugar de nacimiento.",
+        "type": "empieza",
+        "letter": "n"
+      },
+      {
+        "id": "01173",
+        "lemma": "acuñación",
+        "definition": "El proceso de fabricar monedas a partir de metal precioso.",
+        "type": "contiene",
+        "letter": "ñ"
+      },
+      {
+        "id": "46470",
+        "lemma": "opar",
+        "definition": "Cultivar una tierra.",
+        "type": "empieza",
+        "letter": "o"
+      },
+      {
+        "id": "51883",
+        "lemma": "procesionista",
+        "definition": "persona que participa en una procesión.",
+        "type": "empieza",
+        "letter": "p"
+      },
+      {
+        "id": "52789",
+        "lemma": "quelenquelén",
+        "definition": "Juego infantil.",
+        "type": "empieza",
+        "letter": "q"
+      },
+      {
+        "id": "53650",
+        "lemma": "rayar",
+        "definition": "Hacer rayas en una superficie.",
+        "type": "empieza",
+        "letter": "r"
+      },
+      {
+        "id": "58139",
+        "lemma": "sestar",
+        "definition": "descansar un rato.",
+        "type": "empieza",
+        "letter": "s"
+      },
+      {
+        "id": "19165",
+        "lemma": "costrón",
+        "definition": "Persona que es muy tacaña.",
+        "type": "contiene",
+        "letter": "t"
+      },
+      {
+        "id": "64003",
+        "lemma": "urnición",
+        "definition": "La urnición es una sensación de ardor o picazón en la piel.",
+        "type": "empieza",
+        "letter": "u"
+      },
+      {
+        "id": "64247",
+        "lemma": "vallado",
+        "definition": "Un vallado es una estructura construida con madera, metal u otros materiales para delimitar un área.",
+        "type": "empieza",
+        "letter": "v"
+      },
+      {
+        "id": "45229",
+        "lemma": "ndowé",
+        "definition": "palabra que se refiere a una persona con una actitud negativa.",
+        "type": "contiene",
+        "letter": "w"
+      },
+      {
+        "id": "65575",
+        "lemma": "xeca",
+        "definition": "Pequeña araña de color café con manchas blancas.",
+        "type": "empieza",
+        "letter": "x"
+      },
+      {
+        "id": "34656",
+        "lemma": "halacabuyas",
+        "definition": "una persona muy habladora",
+        "type": "contiene",
+        "letter": "y"
+      },
+      {
+        "id": "65822",
+        "lemma": "zacamecate",
+        "definition": "Persona que se dedica a vender objetos de segunda mano.",
+        "type": "empieza",
+        "letter": "z"
+      }
+    ]
   }
 ]
