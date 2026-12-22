@@ -61302,5 +61302,199 @@
         "letter": "z"
       }
     ]
+  },
+  {
+    "date": "2026-12-22",
+    "words": [
+      {
+        "id": "54076",
+        "lemma": "recolar",
+        "definition": "volver a colocar.",
+        "type": "contiene",
+        "letter": "a"
+      },
+      {
+        "id": "52743",
+        "lemma": "quebrancina",
+        "definition": "Juego de mesa antiguo en el que se lanzan dados y los jugadores deben avanzar sus fichas.",
+        "type": "contiene",
+        "letter": "b"
+      },
+      {
+        "id": "14595",
+        "lemma": "champa",
+        "definition": "Un champa es una unidad fonológica en la que se produce un cambio en el sonido de una palabra.",
+        "type": "empieza",
+        "letter": "c"
+      },
+      {
+        "id": "21104",
+        "lemma": "derrostrarse",
+        "definition": "mostrar una habilidad o un conocimiento de algo.",
+        "type": "empieza",
+        "letter": "d"
+      },
+      {
+        "id": "27087",
+        "lemma": "ensay",
+        "definition": "Prueba o ensayo para comprobar la calidad de algo.",
+        "type": "empieza",
+        "letter": "e"
+      },
+      {
+        "id": "31617",
+        "lemma": "foniatría",
+        "definition": "Rama de la medicina que se encarga de la prevención, diagnóstico y tratamiento de los trastornos de la voz, el habla y el lenguaje.",
+        "type": "empieza",
+        "letter": "f"
+      },
+      {
+        "id": "32614",
+        "lemma": "gallinuela",
+        "definition": "Una gallinuela es un ave acuática pequeña y de color pardo.",
+        "type": "empieza",
+        "letter": "g"
+      },
+      {
+        "id": "34870",
+        "lemma": "heliograbado",
+        "definition": "Una técnica de grabado en la que se usa un láser para grabar una imagen en una superficie.",
+        "type": "empieza",
+        "letter": "h"
+      },
+      {
+        "id": "38261",
+        "lemma": "irreligión",
+        "definition": "Una ausencia o rechazo de la religión.",
+        "type": "empieza",
+        "letter": "i"
+      },
+      {
+        "id": "25436",
+        "lemma": "empajolar",
+        "definition": "atar con cuerda.",
+        "type": "contiene",
+        "letter": "j"
+      },
+      {
+        "id": "35561",
+        "lemma": "hockey",
+        "definition": "Un deporte de equipo en el que los jugadores intentan pasar una pelota con palos para marcar un gol en el campo contrario.",
+        "type": "contiene",
+        "letter": "k"
+      },
+      {
+        "id": "09217",
+        "lemma": "bernegal",
+        "definition": "Planta herbácea anual de la familia de las compuestas.",
+        "type": "contiene",
+        "letter": "l"
+      },
+      {
+        "id": "17120",
+        "lemma": "comiquita",
+        "definition": "Pequeña historia cómica.",
+        "type": "contiene",
+        "letter": "m"
+      },
+      {
+        "id": "45402",
+        "lemma": "nervosidad",
+        "definition": "La nervosidad es una sensación de inquietud, ansiedad o preocupación que se siente cuando alguien está en una situación estresante.",
+        "type": "empieza",
+        "letter": "n"
+      },
+      {
+        "id": "45910",
+        "lemma": "ñandubay",
+        "definition": "Una danza típica de la región de la Guayana Venezolana.",
+        "type": "empieza",
+        "letter": "ñ"
+      },
+      {
+        "id": "27988",
+        "lemma": "escalonamiento",
+        "definition": "es el proceso de dividir algo en etapas o niveles.",
+        "type": "contiene",
+        "letter": "o"
+      },
+      {
+        "id": "36331",
+        "lemma": "impasible",
+        "definition": "Que no siente emociones.",
+        "type": "contiene",
+        "letter": "p"
+      },
+      {
+        "id": "53732",
+        "lemma": "realquilar",
+        "definition": "alquilar de nuevo",
+        "type": "contiene",
+        "letter": "q"
+      },
+      {
+        "id": "52552",
+        "lemma": "pulverizador",
+        "definition": "Un dispositivo que reduce un material sólido a polvo fino.",
+        "type": "contiene",
+        "letter": "r"
+      },
+      {
+        "id": "56288",
+        "lemma": "romanística",
+        "definition": "Estudio de la cultura y la lengua de los gitanos.",
+        "type": "contiene",
+        "letter": "s"
+      },
+      {
+        "id": "42513",
+        "lemma": "matriculación",
+        "definition": "La matriculación es el proceso de registro de un vehículo para que pueda circular legalmente.",
+        "type": "contiene",
+        "letter": "t"
+      },
+      {
+        "id": "59908",
+        "lemma": "supernova",
+        "definition": "una explosión estelar que libera una cantidad enorme de energía.",
+        "type": "contiene",
+        "letter": "u"
+      },
+      {
+        "id": "17140",
+        "lemma": "comitiva",
+        "definition": "Grupo de personas que se reúnen con un propósito común.",
+        "type": "contiene",
+        "letter": "v"
+      },
+      {
+        "id": "65552",
+        "lemma": "wahabita",
+        "definition": "Relativo a la secta islámica wahabí.",
+        "type": "empieza",
+        "letter": "w"
+      },
+      {
+        "id": "16276",
+        "lemma": "claxon",
+        "definition": "Claxon, un dispositivo que produce un sonido fuerte para avisar a otros conductores.",
+        "type": "contiene",
+        "letter": "x"
+      },
+      {
+        "id": "65736",
+        "lemma": "yogar",
+        "definition": "Realizar ejercicios físicos y respiratorios para relajar el cuerpo y la mente.",
+        "type": "empieza",
+        "letter": "y"
+      },
+      {
+        "id": "66129",
+        "lemma": "zatiquero",
+        "definition": "Persona que fabrica o vende zapatos.",
+        "type": "empieza",
+        "letter": "z"
+      }
+    ]
   }
 ]
