@@ -61496,5 +61496,199 @@
         "letter": "z"
       }
     ]
+  },
+  {
+    "date": "2026-12-23",
+    "words": [
+      {
+        "id": "57230",
+        "lemma": "sanchecia",
+        "definition": "una marca de identidad o una señal de reconocimiento.",
+        "type": "contiene",
+        "letter": "a"
+      },
+      {
+        "id": "09716",
+        "lemma": "blinis",
+        "definition": "Pequeñas tortitas de harina de trigo.",
+        "type": "empieza",
+        "letter": "b"
+      },
+      {
+        "id": "11626",
+        "lemma": "cáliga",
+        "definition": "un tipo de calzado de cuero usado en la época colonial.",
+        "type": "empieza",
+        "letter": "c"
+      },
+      {
+        "id": "24135",
+        "lemma": "disoluble",
+        "definition": "Que se puede disolver.",
+        "type": "empieza",
+        "letter": "d"
+      },
+      {
+        "id": "25799",
+        "lemma": "enastar",
+        "definition": "Encolar.",
+        "type": "empieza",
+        "letter": "e"
+      },
+      {
+        "id": "01496",
+        "lemma": "aerocriptografía",
+        "definition": "La aerocriptografía es una técnica de seguridad que se usa para encriptar y proteger la información transmitida a través del aire.",
+        "type": "contiene",
+        "letter": "f"
+      },
+      {
+        "id": "33696",
+        "lemma": "graduar",
+        "definition": "Clasificar o distribuir en grados.",
+        "type": "empieza",
+        "letter": "g"
+      },
+      {
+        "id": "55920",
+        "lemma": "riachuelo",
+        "definition": "Un curso de agua pequeño, generalmente un arroyo.",
+        "type": "contiene",
+        "letter": "h"
+      },
+      {
+        "id": "01026",
+        "lemma": "acreción",
+        "definition": "Incremento, aumento.",
+        "type": "contiene",
+        "letter": "i"
+      },
+      {
+        "id": "38495",
+        "lemma": "jaguarzo",
+        "definition": "Una variedad de árbol de la familia de las rosáceas.",
+        "type": "empieza",
+        "letter": "j"
+      },
+      {
+        "id": "19408",
+        "lemma": "cricket",
+        "definition": "Deporte de bateo y carrera entre dos equipos de once jugadores cada uno.",
+        "type": "contiene",
+        "letter": "k"
+      },
+      {
+        "id": "36406",
+        "lemma": "implantar",
+        "definition": "Introducir algo en un lugar.",
+        "type": "contiene",
+        "letter": "l"
+      },
+      {
+        "id": "23885",
+        "lemma": "dimisión",
+        "definition": "Dimisión es la renuncia voluntaria de un cargo o título.",
+        "type": "contiene",
+        "letter": "m"
+      },
+      {
+        "id": "39527",
+        "lemma": "lanzazo",
+        "definition": "Acción de lanzar algo con fuerza.",
+        "type": "contiene",
+        "letter": "n"
+      },
+      {
+        "id": "29547",
+        "lemma": "estreñimiento",
+        "definition": "Un trastorno gastrointestinal caracterizado por evacuaciones intestinales infrecuentes y dolorosas.",
+        "type": "contiene",
+        "letter": "ñ"
+      },
+      {
+        "id": "46940",
+        "lemma": "oxalato",
+        "definition": "una sal derivada del ácido oxálico.",
+        "type": "empieza",
+        "letter": "o"
+      },
+      {
+        "id": "46174",
+        "lemma": "ocupar",
+        "definition": "Tomar posesión de algo.",
+        "type": "contiene",
+        "letter": "p"
+      },
+      {
+        "id": "52914",
+        "lemma": "quilete",
+        "definition": "Pequeña y fina tela de lana.",
+        "type": "empieza",
+        "letter": "q"
+      },
+      {
+        "id": "20415",
+        "lemma": "datario",
+        "definition": "una persona que lleva un registro de datos.",
+        "type": "contiene",
+        "letter": "r"
+      },
+      {
+        "id": "17333",
+        "lemma": "compulsar",
+        "definition": "revisar documentos oficiales para verificar su autenticidad.",
+        "type": "contiene",
+        "letter": "s"
+      },
+      {
+        "id": "09188",
+        "lemma": "bergamote",
+        "definition": "La bergamota es un cítrico de sabor ácido y aroma intenso.",
+        "type": "contiene",
+        "letter": "t"
+      },
+      {
+        "id": "63864",
+        "lemma": "ululato",
+        "definition": "un aullido prolongado de un animal, especialmente un lobo.",
+        "type": "empieza",
+        "letter": "u"
+      },
+      {
+        "id": "54355",
+        "lemma": "reenvidar",
+        "definition": "Rehacer una venda.",
+        "type": "contiene",
+        "letter": "v"
+      },
+      {
+        "id": "65566",
+        "lemma": "wincha",
+        "definition": "Una polea con una cuerda enrollada en ella usada para elevar objetos pesados.",
+        "type": "empieza",
+        "letter": "w"
+      },
+      {
+        "id": "09594",
+        "lemma": "bisexualidad",
+        "definition": "la atracción sexual hacia ambos sexos.",
+        "type": "contiene",
+        "letter": "x"
+      },
+      {
+        "id": "65746",
+        "lemma": "yoltasca",
+        "definition": "Persona que se comporta de forma grosera o descortés.",
+        "type": "empieza",
+        "letter": "y"
+      },
+      {
+        "id": "66174",
+        "lemma": "zoltaní",
+        "definition": "Zoltaní es una lengua hablada por los zoltaníes, una tribu de la antigua región de Transilvania, ahora parte de Rumania.",
+        "type": "empieza",
+        "letter": "z"
+      }
+    ]
   }
 ]
