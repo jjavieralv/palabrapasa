@@ -61690,5 +61690,199 @@
         "letter": "z"
       }
     ]
+  },
+  {
+    "date": "2026-12-24",
+    "words": [
+      {
+        "id": "03442",
+        "lemma": "almofía",
+        "definition": "Antigua unidad de medida de capacidad para líquidos, equivalente a 18 litros.",
+        "type": "empieza",
+        "letter": "a"
+      },
+      {
+        "id": "02562",
+        "lemma": "albedo",
+        "definition": "Es la cantidad de luz que refleja un objeto.",
+        "type": "contiene",
+        "letter": "b"
+      },
+      {
+        "id": "14151",
+        "lemma": "cenzonte",
+        "definition": "Un cenzonte es una persona que es muy buena para contar chistes.",
+        "type": "empieza",
+        "letter": "c"
+      },
+      {
+        "id": "24546",
+        "lemma": "dramáticamente",
+        "definition": "de manera dramática.",
+        "type": "empieza",
+        "letter": "d"
+      },
+      {
+        "id": "43451",
+        "lemma": "mieloma",
+        "definition": "Mieloma múltiple.",
+        "type": "contiene",
+        "letter": "e"
+      },
+      {
+        "id": "32306",
+        "lemma": "fundamentalismo",
+        "definition": "El fundamentalismo es una forma de pensamiento extremista que se caracteriza por su rigidez y literalidad en la interpretación de la religión o de otras ideologías.",
+        "type": "empieza",
+        "letter": "f"
+      },
+      {
+        "id": "33394",
+        "lemma": "glifo",
+        "definition": "Signo o símbolo usado para representar una palabra o idea.",
+        "type": "empieza",
+        "letter": "g"
+      },
+      {
+        "id": "37347",
+        "lemma": "inhabitación",
+        "definition": "Inhabitación es el proceso de vivir en un lugar.",
+        "type": "contiene",
+        "letter": "h"
+      },
+      {
+        "id": "12302",
+        "lemma": "cantimplora",
+        "definition": "una cantimplora es un recipiente pequeño usado para transportar y guardar líquidos.",
+        "type": "contiene",
+        "letter": "i"
+      },
+      {
+        "id": "38585",
+        "lemma": "jaqueta",
+        "definition": "una prenda de abrigo corta con cierre.",
+        "type": "empieza",
+        "letter": "j"
+      },
+      {
+        "id": "58232",
+        "lemma": "shock",
+        "definition": "Estado de choque, una reacción física y emocional a una gran cantidad de estrés.",
+        "type": "contiene",
+        "letter": "k"
+      },
+      {
+        "id": "27088",
+        "lemma": "ensayalar",
+        "definition": "Practicar algo antes de hacerlo en la vida real.",
+        "type": "contiene",
+        "letter": "l"
+      },
+      {
+        "id": "44523",
+        "lemma": "mostacho",
+        "definition": "Una barba que se extiende desde la parte superior de la boca hasta la barbilla.",
+        "type": "empieza",
+        "letter": "m"
+      },
+      {
+        "id": "45236",
+        "lemma": "neblí",
+        "definition": "Una niebla fina y densa que cae en la mañana.",
+        "type": "empieza",
+        "letter": "n"
+      },
+      {
+        "id": "33857",
+        "lemma": "grañón",
+        "definition": "una persona que se muestra excesivamente avara o tacaña.",
+        "type": "contiene",
+        "letter": "ñ"
+      },
+      {
+        "id": "46175",
+        "lemma": "ocurrencia",
+        "definition": "Idea o pensamiento que surge de manera espontánea.",
+        "type": "empieza",
+        "letter": "o"
+      },
+      {
+        "id": "46843",
+        "lemma": "osteopatía",
+        "definition": "Terapia alternativa que utiliza manipulación de los tejidos blandos y articulaciones para tratar una variedad de enfermedades.",
+        "type": "contiene",
+        "letter": "p"
+      },
+      {
+        "id": "47919",
+        "lemma": "parqué",
+        "definition": "Un tipo de suelo de madera.",
+        "type": "contiene",
+        "letter": "q"
+      },
+      {
+        "id": "54301",
+        "lemma": "redrosaca",
+        "definition": "La acción de recoger algo con una cuerda.",
+        "type": "empieza",
+        "letter": "r"
+      },
+      {
+        "id": "30858",
+        "lemma": "fenomenalismo",
+        "definition": "El punto de vista de que los fenómenos son todo lo que existe.",
+        "type": "contiene",
+        "letter": "s"
+      },
+      {
+        "id": "12267",
+        "lemma": "cantante",
+        "definition": "alguien que canta.",
+        "type": "contiene",
+        "letter": "t"
+      },
+      {
+        "id": "59770",
+        "lemma": "sufrimiento",
+        "definition": "dolor, angustia, aflicción.",
+        "type": "contiene",
+        "letter": "u"
+      },
+      {
+        "id": "65080",
+        "lemma": "vilano",
+        "definition": "Un vilano es una persona malvada o cruel en una obra de teatro, novela, etc.",
+        "type": "empieza",
+        "letter": "v"
+      },
+      {
+        "id": "45483",
+        "lemma": "newton",
+        "definition": "Matemático, físico, filósofo y teólogo inglés, considerado uno de los científicos más importantes de todos los tiempos.",
+        "type": "contiene",
+        "letter": "w"
+      },
+      {
+        "id": "50027",
+        "lemma": "piroxilina",
+        "definition": "un medicamento usado para tratar la infección bacteriana.",
+        "type": "contiene",
+        "letter": "x"
+      },
+      {
+        "id": "65625",
+        "lemma": "yaguré",
+        "definition": "Instrumento musical originario de la región andina, formado por una caja de madera con una cuerda.",
+        "type": "empieza",
+        "letter": "y"
+      },
+      {
+        "id": "65954",
+        "lemma": "zampear",
+        "definition": "moverse con las patas.",
+        "type": "empieza",
+        "letter": "z"
+      }
+    ]
   }
 ]
