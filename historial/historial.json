@@ -62078,5 +62078,199 @@
         "letter": "z"
       }
     ]
+  },
+  {
+    "date": "2026-12-26",
+    "words": [
+      {
+        "id": "59396",
+        "lemma": "sosera",
+        "definition": "Persona que se comporta con descaro o con exceso de confianza.",
+        "type": "contiene",
+        "letter": "a"
+      },
+      {
+        "id": "37559",
+        "lemma": "insanable",
+        "definition": "Que no puede ser curado.",
+        "type": "contiene",
+        "letter": "b"
+      },
+      {
+        "id": "18382",
+        "lemma": "contravapor",
+        "definition": "una corriente de aire que fluye en dirección contraria a la del viento.",
+        "type": "empieza",
+        "letter": "c"
+      },
+      {
+        "id": "22935",
+        "lemma": "despamplonar",
+        "definition": "deshacer una cama.",
+        "type": "empieza",
+        "letter": "d"
+      },
+      {
+        "id": "27051",
+        "lemma": "enrumbada",
+        "definition": "Enrumbada es la acción de seguir una dirección o camino.",
+        "type": "empieza",
+        "letter": "e"
+      },
+      {
+        "id": "01595",
+        "lemma": "afervorizar",
+        "definition": "Aumentar el entusiasmo.",
+        "type": "contiene",
+        "letter": "f"
+      },
+      {
+        "id": "33238",
+        "lemma": "germanista",
+        "definition": "Un experto en el estudio de la cultura, historia, lengua y literatura alemana.",
+        "type": "empieza",
+        "letter": "g"
+      },
+      {
+        "id": "34596",
+        "lemma": "hábito",
+        "definition": "Una costumbre o tendencia adquirida por repetición de una acción.",
+        "type": "empieza",
+        "letter": "h"
+      },
+      {
+        "id": "61344",
+        "lemma": "teristro",
+        "definition": "una variedad de hierba que crece en el desierto.",
+        "type": "contiene",
+        "letter": "i"
+      },
+      {
+        "id": "39092",
+        "lemma": "justificación",
+        "definition": "Acción de justificar o dar razones para algo.",
+        "type": "empieza",
+        "letter": "j"
+      },
+      {
+        "id": "29767",
+        "lemma": "euskara",
+        "definition": "El idioma oficial del País Vasco.",
+        "type": "contiene",
+        "letter": "k"
+      },
+      {
+        "id": "40609",
+        "lemma": "loba",
+        "definition": "una hembra lobo.",
+        "type": "empieza",
+        "letter": "l"
+      },
+      {
+        "id": "43135",
+        "lemma": "meritoriaje",
+        "definition": "Acción de reconocer y premiar el mérito de alguien.",
+        "type": "empieza",
+        "letter": "m"
+      },
+      {
+        "id": "44985",
+        "lemma": "nabí",
+        "definition": "Persona que comunica un mensaje divino.",
+        "type": "empieza",
+        "letter": "n"
+      },
+      {
+        "id": "45937",
+        "lemma": "ñola",
+        "definition": "una pequeña moneda de oro o plata.",
+        "type": "empieza",
+        "letter": "ñ"
+      },
+      {
+        "id": "14150",
+        "lemma": "cenzayo",
+        "definition": "El cenzayo es una antigua moneda de oro usada en la antigua Grecia.",
+        "type": "contiene",
+        "letter": "o"
+      },
+      {
+        "id": "50770",
+        "lemma": "polvera",
+        "definition": "un recipiente pequeño para guardar polvos de maquillaje.",
+        "type": "empieza",
+        "letter": "p"
+      },
+      {
+        "id": "34135",
+        "lemma": "guanquí",
+        "definition": "Persona que es muy habladora.",
+        "type": "contiene",
+        "letter": "q"
+      },
+      {
+        "id": "56377",
+        "lemma": "ropería",
+        "definition": "Establecimiento donde se venden ropas.",
+        "type": "empieza",
+        "letter": "r"
+      },
+      {
+        "id": "58998",
+        "lemma": "soflama",
+        "definition": "Encendido rápido de un motor.",
+        "type": "empieza",
+        "letter": "s"
+      },
+      {
+        "id": "35118",
+        "lemma": "hetaira",
+        "definition": "cortesana de la antigua Grecia.",
+        "type": "contiene",
+        "letter": "t"
+      },
+      {
+        "id": "64059",
+        "lemma": "usufructo",
+        "definition": "El derecho de usar y disfrutar de los bienes de otra persona, generalmente por un período limitado de tiempo.",
+        "type": "empieza",
+        "letter": "u"
+      },
+      {
+        "id": "01251",
+        "lemma": "adenovirus",
+        "definition": "un virus común que causa infecciones respiratorias, ojos rojos y diarrea.",
+        "type": "contiene",
+        "letter": "v"
+      },
+      {
+        "id": "65551",
+        "lemma": "wahabismo",
+        "definition": "Un movimiento islámico sunita que aboga por una aplicación estricta de los principios del islam.",
+        "type": "empieza",
+        "letter": "w"
+      },
+      {
+        "id": "65591",
+        "lemma": "xilófono",
+        "definition": "Instrumento musical de percusión que consta de una serie de láminas de madera de diferentes tamaños.",
+        "type": "empieza",
+        "letter": "x"
+      },
+      {
+        "id": "65599",
+        "lemma": "ya",
+        "definition": "ahora mismo.",
+        "type": "empieza",
+        "letter": "y"
+      },
+      {
+        "id": "07806",
+        "lemma": "axiomatizar",
+        "definition": "formular principios como axiomas.",
+        "type": "contiene",
+        "letter": "z"
+      }
+    ]
   }
 ]
