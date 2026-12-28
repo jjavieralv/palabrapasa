@@ -62466,5 +62466,199 @@
         "letter": "z"
       }
     ]
+  },
+  {
+    "date": "2026-12-28",
+    "words": [
+      {
+        "id": "04444",
+        "lemma": "andinista",
+        "definition": "Una persona que realiza actividades de montañismo en los Andes.",
+        "type": "empieza",
+        "letter": "a"
+      },
+      {
+        "id": "10163",
+        "lemma": "bostear",
+        "definition": "gritar con fuerza.",
+        "type": "empieza",
+        "letter": "b"
+      },
+      {
+        "id": "02799",
+        "lemma": "alcornoque",
+        "definition": "Árbol de la familia de las fagáceas, de gran tamaño y de hojas persistentes.",
+        "type": "contiene",
+        "letter": "c"
+      },
+      {
+        "id": "64578",
+        "lemma": "vendaje",
+        "definition": "Tela adhesiva utilizada para sujetar y proteger una herida.",
+        "type": "contiene",
+        "letter": "d"
+      },
+      {
+        "id": "24860",
+        "lemma": "efebo",
+        "definition": "Un joven atractivo, generalmente con una figura esbelta.",
+        "type": "empieza",
+        "letter": "e"
+      },
+      {
+        "id": "37253",
+        "lemma": "influyente",
+        "definition": "Que ejerce una influencia importante.",
+        "type": "contiene",
+        "letter": "f"
+      },
+      {
+        "id": "37322",
+        "lemma": "ingestión",
+        "definition": "el acto de comer o beber algo.",
+        "type": "contiene",
+        "letter": "g"
+      },
+      {
+        "id": "15619",
+        "lemma": "chupé",
+        "definition": "Bebida alcohólica a base de vino y frutas.",
+        "type": "contiene",
+        "letter": "h"
+      },
+      {
+        "id": "38152",
+        "lemma": "invisible",
+        "definition": "invisible.",
+        "type": "empieza",
+        "letter": "i"
+      },
+      {
+        "id": "38745",
+        "lemma": "ji",
+        "definition": "Una unidad de longitud usada en el sistema de medición japonés.",
+        "type": "empieza",
+        "letter": "j"
+      },
+      {
+        "id": "02367",
+        "lemma": "akalché",
+        "definition": "Reencarnación de una persona en una nueva vida.",
+        "type": "contiene",
+        "letter": "k"
+      },
+      {
+        "id": "40946",
+        "lemma": "lusismo",
+        "definition": "La práctica de la lengua portuguesa.",
+        "type": "empieza",
+        "letter": "l"
+      },
+      {
+        "id": "44588",
+        "lemma": "movible",
+        "definition": "adjetivo que se refiere a algo que se puede mover.",
+        "type": "empieza",
+        "letter": "m"
+      },
+      {
+        "id": "48748",
+        "lemma": "penates",
+        "definition": "Los dioses tutelares de la casa, la familia y el hogar.",
+        "type": "contiene",
+        "letter": "n"
+      },
+      {
+        "id": "07998",
+        "lemma": "añacea",
+        "definition": "Una añacea es una palabra que se usa para dar una explicación o aclaración de algo.",
+        "type": "contiene",
+        "letter": "ñ"
+      },
+      {
+        "id": "45971",
+        "lemma": "obesidad",
+        "definition": "Es un trastorno crónico de salud caracterizado por un exceso de grasa corporal.",
+        "type": "empieza",
+        "letter": "o"
+      },
+      {
+        "id": "55094",
+        "lemma": "repechar",
+        "definition": "asegurar algo con clavos.",
+        "type": "contiene",
+        "letter": "p"
+      },
+      {
+        "id": "53028",
+        "lemma": "quipu",
+        "definition": "Un sistema de contabilidad incaico que consiste en una serie de nudos hechos con hilos de lana.",
+        "type": "empieza",
+        "letter": "q"
+      },
+      {
+        "id": "63798",
+        "lemma": "ubrera",
+        "definition": "Una ubrera es una prenda de vestir para la lluvia, generalmente hecha de material impermeable.",
+        "type": "contiene",
+        "letter": "r"
+      },
+      {
+        "id": "57658",
+        "lemma": "sedadera",
+        "definition": "una silla con respaldo alto.",
+        "type": "empieza",
+        "letter": "s"
+      },
+      {
+        "id": "09618",
+        "lemma": "bitadura",
+        "definition": "La bitadura es una técnica usada para construir caminos, puentes y edificios, que implica excavar y colocar grandes bloques de piedra.",
+        "type": "contiene",
+        "letter": "t"
+      },
+      {
+        "id": "18329",
+        "lemma": "contrapunto",
+        "definition": "una técnica musical en la que dos o más melodías se combinan para crear un efecto armónico.",
+        "type": "contiene",
+        "letter": "u"
+      },
+      {
+        "id": "28708",
+        "lemma": "esparvel",
+        "definition": "Una selección cuidadosa de algo.",
+        "type": "contiene",
+        "letter": "v"
+      },
+      {
+        "id": "20407",
+        "lemma": "darwinista",
+        "definition": "Persona que sigue o acepta las teorías de Charles Darwin.",
+        "type": "contiene",
+        "letter": "w"
+      },
+      {
+        "id": "42556",
+        "lemma": "maxtate",
+        "definition": "una expresión para decir que algo es muy bueno.",
+        "type": "contiene",
+        "letter": "x"
+      },
+      {
+        "id": "65732",
+        "lemma": "yodoformo",
+        "definition": "El yodoformo es un compuesto químico orgánico que se usa como desinfectante y para tratar infecciones.",
+        "type": "empieza",
+        "letter": "y"
+      },
+      {
+        "id": "33296",
+        "lemma": "gilipollez",
+        "definition": "Comportamiento o acción estúpida.",
+        "type": "contiene",
+        "letter": "z"
+      }
+    ]
   }
 ]
