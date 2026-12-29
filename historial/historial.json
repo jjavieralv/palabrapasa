@@ -62660,5 +62660,199 @@
         "letter": "z"
       }
     ]
+  },
+  {
+    "date": "2026-12-29",
+    "words": [
+      {
+        "id": "07577",
+        "lemma": "automatización",
+        "definition": "Proceso de controlar una máquina con un sistema electrónico.",
+        "type": "empieza",
+        "letter": "a"
+      },
+      {
+        "id": "08254",
+        "lemma": "baladronear",
+        "definition": "Hablar sin sentido.",
+        "type": "empieza",
+        "letter": "b"
+      },
+      {
+        "id": "12972",
+        "lemma": "carosis",
+        "definition": "una enfermedad infecciosa causada por el virus de la carosis, que provoca fiebre, dolor de cabeza, debilidad y dolor en los músculos.",
+        "type": "empieza",
+        "letter": "c"
+      },
+      {
+        "id": "27654",
+        "lemma": "epicicloide",
+        "definition": "Figura geométrica formada por una curva cerrada generada por el movimiento de un punto fijo sobre una circunferencia.",
+        "type": "contiene",
+        "letter": "d"
+      },
+      {
+        "id": "29116",
+        "lemma": "estache",
+        "definition": "tela fina.",
+        "type": "empieza",
+        "letter": "e"
+      },
+      {
+        "id": "32203",
+        "lemma": "fuelóleo",
+        "definition": "Combustible líquido obtenido de la destilación del petróleo.",
+        "type": "empieza",
+        "letter": "f"
+      },
+      {
+        "id": "04010",
+        "lemma": "amenorgar",
+        "definition": "Disminuir en tamaño.",
+        "type": "contiene",
+        "letter": "g"
+      },
+      {
+        "id": "35088",
+        "lemma": "herrete",
+        "definition": "Un herrete es un pequeño instrumento de metal con un mango de madera que se usa para golpear herraduras.",
+        "type": "empieza",
+        "letter": "h"
+      },
+      {
+        "id": "35563",
+        "lemma": "hogaril",
+        "definition": "Nombre que se le da a la persona que se encarga de los trabajos en una casa.",
+        "type": "contiene",
+        "letter": "i"
+      },
+      {
+        "id": "38601",
+        "lemma": "jaramugo",
+        "definition": "Un jaramugo es una vasija de barro con forma de jarra.",
+        "type": "empieza",
+        "letter": "j"
+      },
+      {
+        "id": "39160",
+        "lemma": "kilopondio",
+        "definition": "Un kilopondio es una unidad de medida de fuerza.",
+        "type": "empieza",
+        "letter": "k"
+      },
+      {
+        "id": "39201",
+        "lemma": "la",
+        "definition": "Artículo femenino singular.",
+        "type": "empieza",
+        "letter": "l"
+      },
+      {
+        "id": "51148",
+        "lemma": "postemilla",
+        "definition": "Estado de ánimo en el que uno se siente abatido por algo.",
+        "type": "contiene",
+        "letter": "m"
+      },
+      {
+        "id": "09277",
+        "lemma": "betabloqueante",
+        "definition": "medicamento para regular la presión arterial.",
+        "type": "contiene",
+        "letter": "n"
+      },
+      {
+        "id": "28633",
+        "lemma": "espadañar",
+        "definition": "Golpear con una espada.",
+        "type": "contiene",
+        "letter": "ñ"
+      },
+      {
+        "id": "46609",
+        "lemma": "orejuela",
+        "definition": "Pieza de metal en forma de anillo, generalmente usada como adorno.",
+        "type": "empieza",
+        "letter": "o"
+      },
+      {
+        "id": "23182",
+        "lemma": "desprivanza",
+        "definition": "falta de privacidad.",
+        "type": "contiene",
+        "letter": "p"
+      },
+      {
+        "id": "65750",
+        "lemma": "yoquepierdista",
+        "definition": "Yoquepierdista, que no se preocupa por las consecuencias de sus acciones.",
+        "type": "contiene",
+        "letter": "q"
+      },
+      {
+        "id": "53991",
+        "lemma": "rechazable",
+        "definition": "Que se puede rechazar.",
+        "type": "empieza",
+        "letter": "r"
+      },
+      {
+        "id": "56842",
+        "lemma": "sacrismocho",
+        "definition": "Una persona que se caracteriza por ser muy exigente y crítica.",
+        "type": "empieza",
+        "letter": "s"
+      },
+      {
+        "id": "43009",
+        "lemma": "menostasia",
+        "definition": "Estado de equilibrio entre los límites de la cantidad y la calidad de algo.",
+        "type": "contiene",
+        "letter": "t"
+      },
+      {
+        "id": "20237",
+        "lemma": "curul",
+        "definition": "Asiento con respaldo y brazos usado por los magistrados en el tribunal.",
+        "type": "contiene",
+        "letter": "u"
+      },
+      {
+        "id": "65361",
+        "lemma": "vizcaitarra",
+        "definition": "Persona originaria de Vizcaya.",
+        "type": "empieza",
+        "letter": "v"
+      },
+      {
+        "id": "65553",
+        "lemma": "walkie-talkie",
+        "definition": "dispositivo de radio para comunicación a corta distancia.",
+        "type": "empieza",
+        "letter": "w"
+      },
+      {
+        "id": "54410",
+        "lemma": "reflexionar",
+        "definition": "Pensar profundamente sobre algo.",
+        "type": "contiene",
+        "letter": "x"
+      },
+      {
+        "id": "59678",
+        "lemma": "subyugar",
+        "definition": "someter a alguien o algo a su control.",
+        "type": "contiene",
+        "letter": "y"
+      },
+      {
+        "id": "10165",
+        "lemma": "bostezo",
+        "definition": "Acción de bostezar.",
+        "type": "contiene",
+        "letter": "z"
+      }
+    ]
   }
 ]
