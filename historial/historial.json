@@ -62854,5 +62854,199 @@
         "letter": "z"
       }
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "words": [
+      {
+        "id": "52085",
+        "lemma": "propaganda",
+        "definition": "La propaganda es una forma de comunicación que busca persuadir a la audiencia para que actúe de una determinada manera.",
+        "type": "contiene",
+        "letter": "a"
+      },
+      {
+        "id": "10717",
+        "lemma": "bujeta",
+        "definition": "Una prenda de vestir que se usa para cubrirse la cabeza.",
+        "type": "empieza",
+        "letter": "b"
+      },
+      {
+        "id": "05871",
+        "lemma": "arcial",
+        "definition": "Relativo al arco.",
+        "type": "contiene",
+        "letter": "c"
+      },
+      {
+        "id": "29482",
+        "lemma": "estrapada",
+        "definition": "Esta es la situación de estar atrapado en una situación difícil de salir.",
+        "type": "contiene",
+        "letter": "d"
+      },
+      {
+        "id": "03010",
+        "lemma": "alfiletero",
+        "definition": "recipiente pequeño para guardar alfileres.",
+        "type": "contiene",
+        "letter": "e"
+      },
+      {
+        "id": "63568",
+        "lemma": "tufarada",
+        "definition": "Una ráfaga de aire.",
+        "type": "contiene",
+        "letter": "f"
+      },
+      {
+        "id": "06995",
+        "lemma": "ataguía",
+        "definition": "Movimiento de la mano para desviar el golpe de un arma.",
+        "type": "contiene",
+        "letter": "g"
+      },
+      {
+        "id": "22524",
+        "lemma": "deshojamiento",
+        "definition": "Acción de deshojar.",
+        "type": "contiene",
+        "letter": "h"
+      },
+      {
+        "id": "07218",
+        "lemma": "atolillo",
+        "definition": "Plato de comida hecho con harina de maíz y agua, a veces con otros ingredientes.",
+        "type": "contiene",
+        "letter": "i"
+      },
+      {
+        "id": "39106",
+        "lemma": "juzgado",
+        "definition": "Es un lugar donde se administra justicia.",
+        "type": "empieza",
+        "letter": "j"
+      },
+      {
+        "id": "39163",
+        "lemma": "kilovoltio",
+        "definition": "Unidad de medida de la potencia eléctrica.",
+        "type": "empieza",
+        "letter": "k"
+      },
+      {
+        "id": "50624",
+        "lemma": "polaridad",
+        "definition": "Característica de una carga eléctrica.",
+        "type": "contiene",
+        "letter": "l"
+      },
+      {
+        "id": "14289",
+        "lemma": "ceroma",
+        "definition": "Sustancia untuosa y suave hecha de sebo, cera y aceites.",
+        "type": "contiene",
+        "letter": "m"
+      },
+      {
+        "id": "45326",
+        "lemma": "negrumo",
+        "definition": "Oscuridad profunda.",
+        "type": "empieza",
+        "letter": "n"
+      },
+      {
+        "id": "45927",
+        "lemma": "ñipe",
+        "definition": "una acción o gesto de burla.",
+        "type": "empieza",
+        "letter": "ñ"
+      },
+      {
+        "id": "46842",
+        "lemma": "osteópata",
+        "definition": "Profesional de la medicina que trata los trastornos musculoesqueléticos a través de técnicas manuales.",
+        "type": "empieza",
+        "letter": "o"
+      },
+      {
+        "id": "52448",
+        "lemma": "pueril",
+        "definition": "Propio de la infancia.",
+        "type": "empieza",
+        "letter": "p"
+      },
+      {
+        "id": "16983",
+        "lemma": "cólquico",
+        "definition": "Cólquico es una palabra usada para referirse a algo que es originario o relacionado con la región de Colquemarca, Perú.",
+        "type": "contiene",
+        "letter": "q"
+      },
+      {
+        "id": "26755",
+        "lemma": "enjambradera",
+        "definition": "Esta palabra se refiere a una actividad en la que una persona se balancea entre dos árboles, usando una cuerda atada a los troncos.",
+        "type": "contiene",
+        "letter": "r"
+      },
+      {
+        "id": "56439",
+        "lemma": "rotacismo",
+        "definition": "El uso de palabras o frases que se repiten.",
+        "type": "contiene",
+        "letter": "s"
+      },
+      {
+        "id": "50983",
+        "lemma": "portafirmas",
+        "definition": "Un dispositivo de seguridad para autenticar documentos electrónicos.",
+        "type": "contiene",
+        "letter": "t"
+      },
+      {
+        "id": "64087",
+        "lemma": "uvaduz",
+        "definition": "Una ciudad de Liechtenstein",
+        "type": "empieza",
+        "letter": "u"
+      },
+      {
+        "id": "64904",
+        "lemma": "vestugo",
+        "definition": "Resto de una estructura antigua.",
+        "type": "empieza",
+        "letter": "v"
+      },
+      {
+        "id": "65549",
+        "lemma": "w",
+        "definition": "doble U.",
+        "type": "empieza",
+        "letter": "w"
+      },
+      {
+        "id": "65572",
+        "lemma": "x",
+        "definition": "X es una letra del alfabeto.",
+        "type": "empieza",
+        "letter": "x"
+      },
+      {
+        "id": "34802",
+        "lemma": "heavy metal",
+        "definition": "Un estilo de música rock caracterizado por distorsiones fuertes de guitarra y una fuerte presencia de ritmos.",
+        "type": "contiene",
+        "letter": "y"
+      },
+      {
+        "id": "65935",
+        "lemma": "zambullimiento",
+        "definition": "Acción de sumergirse en el agua.",
+        "type": "empieza",
+        "letter": "z"
+      }
+    ]
   }
 ]
