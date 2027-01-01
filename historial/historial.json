@@ -63242,5 +63242,199 @@
         "letter": "z"
       }
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "words": [
+      {
+        "id": "65846",
+        "lemma": "zafada",
+        "definition": "Acción o movimiento brusco.",
+        "type": "contiene",
+        "letter": "a"
+      },
+      {
+        "id": "08564",
+        "lemma": "baratear",
+        "definition": "Hacer algo más barato.",
+        "type": "empieza",
+        "letter": "b"
+      },
+      {
+        "id": "15321",
+        "lemma": "chiscón",
+        "definition": "Persona de mal carácter.",
+        "type": "empieza",
+        "letter": "c"
+      },
+      {
+        "id": "31023",
+        "lemma": "fideo",
+        "definition": "Un tipo de pasta alargada y delgada.",
+        "type": "contiene",
+        "letter": "d"
+      },
+      {
+        "id": "55902",
+        "lemma": "rezar",
+        "definition": "Orar a Dios.",
+        "type": "contiene",
+        "letter": "e"
+      },
+      {
+        "id": "04325",
+        "lemma": "anamorfosis",
+        "definition": "Una anamorfosis es una distorsión visual en la que una imagen aparece deformada cuando se ve desde un ángulo específico.",
+        "type": "contiene",
+        "letter": "f"
+      },
+      {
+        "id": "47047",
+        "lemma": "págalo",
+        "definition": "Una expresión usada para indicar que alguien debe pagar por algo.",
+        "type": "contiene",
+        "letter": "g"
+      },
+      {
+        "id": "62603",
+        "lemma": "trancahílo",
+        "definition": "Cosa difícil de realizar.",
+        "type": "contiene",
+        "letter": "h"
+      },
+      {
+        "id": "37677",
+        "lemma": "instrumentación",
+        "definition": "El proceso de diseñar, instalar y operar sistemas de instrumentos para controlar y medir un proceso.",
+        "type": "empieza",
+        "letter": "i"
+      },
+      {
+        "id": "38883",
+        "lemma": "jorobeta",
+        "definition": "una persona que tiene una postura encorvada o una deformidad en la espalda.",
+        "type": "empieza",
+        "letter": "j"
+      },
+      {
+        "id": "39163",
+        "lemma": "kilovoltio",
+        "definition": "Unidad de medida de la potencia eléctrica.",
+        "type": "empieza",
+        "letter": "k"
+      },
+      {
+        "id": "39633",
+        "lemma": "lateranense",
+        "definition": "Relativo o perteneciente a la ciudad de Laterano, en Roma.",
+        "type": "empieza",
+        "letter": "l"
+      },
+      {
+        "id": "29790",
+        "lemma": "evangélicamente",
+        "definition": "de manera evangélica.",
+        "type": "contiene",
+        "letter": "m"
+      },
+      {
+        "id": "02875",
+        "lemma": "alegorización",
+        "definition": "una figura retórica que se utiliza para representar una idea abstracta.",
+        "type": "contiene",
+        "letter": "n"
+      },
+      {
+        "id": "13763",
+        "lemma": "cañaveral",
+        "definition": "Área de terreno cubierta de cañas.",
+        "type": "contiene",
+        "letter": "ñ"
+      },
+      {
+        "id": "45963",
+        "lemma": "obediencial",
+        "definition": "adjetivo que se refiere a alguien que obedece la autoridad.",
+        "type": "empieza",
+        "letter": "o"
+      },
+      {
+        "id": "36422",
+        "lemma": "implume",
+        "definition": "Que carece de plumas.",
+        "type": "contiene",
+        "letter": "p"
+      },
+      {
+        "id": "19143",
+        "lemma": "costarriqueñismo",
+        "definition": "características y formas de vida propias de Costa Rica.",
+        "type": "contiene",
+        "letter": "q"
+      },
+      {
+        "id": "13127",
+        "lemma": "carrusel",
+        "definition": "Un carrusel es una atracción de feria que consiste en una plataforma giratoria con caballos, coches o figuras que se mueven alrededor de un eje central.",
+        "type": "contiene",
+        "letter": "r"
+      },
+      {
+        "id": "22995",
+        "lemma": "despegar",
+        "definition": "desprenderse, separarse.",
+        "type": "contiene",
+        "letter": "s"
+      },
+      {
+        "id": "06089",
+        "lemma": "armento",
+        "definition": "Una prenda de vestir que cubre el torso.",
+        "type": "contiene",
+        "letter": "t"
+      },
+      {
+        "id": "04977",
+        "lemma": "antinuclear",
+        "definition": "Relacionado con la oposición al uso de la energía nuclear.",
+        "type": "contiene",
+        "letter": "u"
+      },
+      {
+        "id": "65238",
+        "lemma": "visceral",
+        "definition": "Relativo al abdomen.",
+        "type": "empieza",
+        "letter": "v"
+      },
+      {
+        "id": "60087",
+        "lemma": "swing",
+        "definition": "Estilo de música y baile de los años 30.",
+        "type": "contiene",
+        "letter": "w"
+      },
+      {
+        "id": "30054",
+        "lemma": "expeler",
+        "definition": "Expulsar.",
+        "type": "contiene",
+        "letter": "x"
+      },
+      {
+        "id": "46960",
+        "lemma": "oyente",
+        "definition": "persona que escucha.",
+        "type": "contiene",
+        "letter": "y"
+      },
+      {
+        "id": "66096",
+        "lemma": "zarpada",
+        "definition": "Persona astuta o lista.",
+        "type": "empieza",
+        "letter": "z"
+      }
+    ]
   }
 ]
